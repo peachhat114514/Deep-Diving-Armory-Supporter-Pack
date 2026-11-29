@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<contentpackage name="Deep-Diving-Armory-Supporter-Pack" modversion="1.0" corepackage="False" steamworkshopid="3847821021" gameversion="1.15.33.2" AccentColor="{R:255 G:255 B:255 A:255}">
+  <Dependency identifier="Deep-Diving-Armory" names="Deep-Diving-Armory" ids="3159849099" SteamAppIds="" isoptional="False" order="Above" />
+  <Item file="%ModDir%/SupporterPack/Weapon/machinegun/machinegun_tun/6p41_darkdog.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/machinegun/machinegun_tun/rm338.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/machinegun/machinegun_tun/rpd_thesun.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/machinegun/machinegun_tun/hs3000.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/aek973.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/ak74m_mygo.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/g36c_roger.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/lyxn.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/ak74m_103.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/sa58_sheep.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/vhs_d3_baka.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/mk17_peach.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/QBZ95_chixiao.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_tun/ots14.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/rifle/rifle_steel/mkb42h.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/sniperrifle/sniper_tun/mk22.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/sniperrifle/sniper_tun/ar15_xiaohua.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/sniperrifle/sniper_tun/m14ebr_moonwolf.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/sniperrifle/sniper_tun/izanagi_paidaxing.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/sniperrifle/sniper_tun/gauss.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/grenadelauncher/gl_phy/meteorite.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/launchers/launchers_tun/saintpredator.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/shotgun/shotgun_tun/three_shotgun.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/melee/wuchuan.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/ammo/NewMag/SupporterMag.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/ammo/NewMag/SpecialMag.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/ammo/NewAmmoRound/SupporterRound.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/grenadelauncher/gl_ammo.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/launchers/launcher_shell_supporter.xml" />
+  <Item file="%ModDir%/SupporterPack/Weapon/part/design_supporter.xml" />
+  <Item file="%ModDir%/SupporterPack/Jobgear/common_suit.xml" />
+  <Item file="%ModDir%/SupporterPack/Jobgear/common_hat.xml" />
+  <Item file="%ModDir%/SupporterPack/Jobgear/exoskeleton.xml" />
+  <Item file="%ModDir%/SupporterPack/Jobgear/alice_exo.xml" />
+  <Missions file="%ModDir%/SupporterPack/Missions/mission_pigcat_nightmare.xml" />
+  <NPCSets file="%ModDir%/SupporterPack/NPC/Pigcat/Pigcat1.xml" />
+  <NPCSets file="%ModDir%/SupporterPack/NPC/Pigcat/Pigcat2.xml" />
+  <Sounds file="%ModDir%/SupporterPack/music/music.xml" />
+  <Text file="%ModDir%/SupporterPack/text/Chinese.xml" />
+  <Text file="%ModDir%/SupporterPack/text/English.xml" />
+</contentpackage>

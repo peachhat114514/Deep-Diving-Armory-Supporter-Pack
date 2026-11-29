@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<sounds>
+  <!-- 猪咪小队bgm -->
+  <music file="%ModDir%/SupporterPack/music/Flame of Nuclear.ogg" type="deep_pigcatteam_1" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/The Survivor, The Winner.ogg" type="deep_pigcatteam_1" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Steel Rain.ogg" type="deep_pigcatteam_2" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Battlefield 6 Warsaw Theme.ogg" type="deep_pigcatteam_2" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Razormind.ogg" type="deep_pigcatteam_3" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/XI.ogg" type="deep_pigcatteam_3" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Hunted.ogg" type="deep_pigcatteam_4" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Decible.ogg" type="deep_pigcatteam_4" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Host .b.ogg" type="deep_pigcatteam_5" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/tragedy.ogg" type="deep_pigcatteam_5" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/Disposal Unit.ogg" type="deep_pigcatteam_6" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/The Automaton Legion.ogg" type="deep_pigcatteam_6" intensityrange="0,100"/>
+  <music file="%ModDir%/SupporterPack/music/grizzlies3.ogg" type="deep_pigcatteam_end" intensityrange="0,100"/>
+  <!-- 猪咪小队bgm -->
+</sounds>

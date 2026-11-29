@@ -154,7 +154,7 @@
 （处理卡壳6s,射速700发/分钟,-20%移速）</entitydescription.deep_rpd_thesun>
 <entityname.deep_sa58_sheep>‖color:gui.blue‖"Light of Hope"‖end‖SA-58突击步枪</entityname.deep_sa58_sheep>
 <entitydescription.deep_sa58_sheep>羊排的专属武器，贴图出自暗区
-专属定制的SA58突击步枪，使用7.62x51mm子弹，搭配40发大弹鼓，提供强大的火力
+专属定制的SA58突击步枪，使用7.62x51mm子弹，搭配50发大弹鼓，提供强大的火力
 ‖color:gui.red‖（自带1-3倍镜）‖end‖
 ‖color:gui.red‖（自带激光指示器）‖end‖
 ‖color:gui.red‖（隐匿：-50%怪物的侦察与听力范围）‖end‖
@@ -360,7 +360,7 @@
 （换弹1.8s,射速780发/分钟）
 </entitydescription.deep_g36c_roger>
 <entityname.deep_rm338_taizong>RM338通用机枪（钨刚机枪）</entityname.deep_rm338_taizong>
-<entitydescription.deep_rm338_taizong>台总的专属武器，发射.338马格南子弹的通用机枪，拥有破坏性的威力
+<entitydescription.deep_rm338_taizong>台总的专属武器，发射.338诺玛子弹的通用机枪，拥有破坏性的威力
 ‖color:gui.red‖（手持机枪蹲下时，-70%散布）‖end‖
 ‖color:gui.green‖（射击模式：全自动）‖end‖
 （换弹8s,射速500发/分钟,-40%移速）</entitydescription.deep_rm338_taizong>
@@ -459,4 +459,9 @@
 ‖color:gui.red‖敌方情报‖end‖：10人
 ‖color:gui.red‖杀死所有人后有1波增援，共5波增援‖end‖
 ‖color:gui.red‖警告：绝境——不要回答——‖end‖
-‖color:gui.red‖不要使用舰炮‖end‖</missiondescription.deep_destory_pigcatteam_nightmare_first><missionsuccess.deep_destory_pigcatteam_nightmare_first>"演习结束，记得擦干自己身上的人造血液，前去军需官处领取奖励"</missionsuccess.deep_destory_pigcatteam_nightmare_first><missionfailure.deep_destory_pigcatteam_nightmare_first>"很抱歉你们的船队没能完成深潜考核，没干系，下次还有机会"</missionfailure.deep_destory_pigcatteam_nightmare_first><missionheader0.deep_destory_pigcatteam_nightmare_first>开幕式结束</missionheader0.deep_destory_pigcatteam_nightmare_first><missionmessage0.deep_destory_pigcatteam_nightmare_first>"你们通过了开幕式？很好，是时候让演习激烈点了！"</missionmessage0.deep_destory_pigcatteam_nightmare_first></infotexts>
+‖color:gui.red‖不要使用舰炮‖end‖</missiondescription.deep_destory_pigcatteam_nightmare_first><missionsuccess.deep_destory_pigcatteam_nightmare_first>"演习结束，记得擦干自己身上的人造血液，前去军需官处领取奖励"</missionsuccess.deep_destory_pigcatteam_nightmare_first><missionfailure.deep_destory_pigcatteam_nightmare_first>"很抱歉你们的船队没能完成深潜考核，没干系，下次还有机会"</missionfailure.deep_destory_pigcatteam_nightmare_first><missionheader0.deep_destory_pigcatteam_nightmare_first>开幕式结束</missionheader0.deep_destory_pigcatteam_nightmare_first><missionmessage0.deep_destory_pigcatteam_nightmare_first>"你们通过了开幕式？很好，是时候让演习激烈点了！"</missionmessage0.deep_destory_pigcatteam_nightmare_first>
+<entityname.deep_exoskeleton_ast_rivet_design>AST-Rivet"坚垒"重装外骨骼设计图</entityname.deep_exoskeleton_ast_rivet_design>
+<entitydescription.deep_exoskeleton_ast_rivet_design>一份重装外骨骼设计图，为联盟绝密资料，深潜小队将其交付与你，作为最终礼物
+‖color:gui.red‖完成"渊默深潜行动"（绝境）（N15）获得‖end‖
+</entitydescription.deep_exoskeleton_ast_rivet_design>
+</infotexts>

@@ -1,6 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-
   <Item name="" identifier="deep_762x39_virtual_100_redsun" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.23" health="100" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_rpd_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
     <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
@@ -23,7 +22,6 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
   </Item>
-
   <Item name="" identifier="deep_792x33_virtual_30_mkb42h" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="4" scale="0.2" health="30" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_mkb42h_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
     <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
@@ -46,7 +44,6 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
   </Item>
-
   <Item name="" identifier="deep_762x54r_virtual_100_6p41" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.22" health="100" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_6p41_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
     <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
@@ -69,7 +66,6 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
   </Item>
-
   <Item name="" identifier="deep_338nm_virtual_100_rm338" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.25" health="100" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_338nm_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
     <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
@@ -92,7 +88,6 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
   </Item>
-
   <Item name="" identifier="deep_338lm_virtual_10_mk22" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="2" scale="0.2" health="10" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_338lm_mk22_mag,86_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
     <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
@@ -115,7 +110,6 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
   </Item>
-
   <Item name="" identifier="deep_50beowulf_virtual_10_ar50" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="4" scale="0.28" health="10" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_50beowulf_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
     <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
@@ -138,5 +132,26 @@
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
   </Item>
-
+  <Item name="" identifier="deep_556x45_virtual_300_hs3000" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.25" health="300" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_hs3000_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
+    <!--
+    <Price baseprice="40" sold="false" buyingpricemultiplier="2.0" minamount="8" maxamount="8" canbespecial="true" minleveldifficulty="0" displaynonempty="false">
+      <Price storeidentifier="merchantoutpost" multiplier="1" />
+      <Price storeidentifier="merchantcity" multiplier="1" />
+      <Price storeidentifier="merchantresearch" multiplier="1" />
+      <Price storeidentifier="merchantmilitary" multiplier="1" />
+      <Price storeidentifier="merchantmine" multiplier="1" />
+    </Price>
+    -->
+    <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="5" amount="1">
+      <!--<RequiredSkill identifier="weapons" level="40" />-->
+      <RequiredItem identifier="glassfibre" amount="1" />
+    </Fabricate>
+    <Deconstruct time="5"></Deconstruct>
+    <InventoryIcon texture="%ModDir%/SupporterPack/weapon/ammo/NewMag/Mag1.png" sourcerect="13,10,128,169" />
+    <Sprite texture="%ModDir%/SupporterPack/weapon/ammo/NewMag/Mag1.png" depth="0.549" sourcerect="13,10,128,169" origin="0.5,0.5" />
+    <Body width="130" height="170" density="10" />
+    <VirtualizedMagazine MaxSize="300" AllowedAmmoTags="deep_556x45_round" />
+    <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
+    <ManualMagazineLoading />
+  </Item>
 </Items>

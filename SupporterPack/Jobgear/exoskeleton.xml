@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" identifier="deep_exoskeleton_ast_rivet" subcategory="deep_exo" category="Diving,Equipment" tags="diving,deepdiving,deepdivinglarge,divinggear_wearableindoors,human" scale="0.45" fireproof="true" description="" isshootable="true" allowdroppingonswapwith="diving" impactsoundtag="impact_metal_heavy" botpriority="0.01" cargocontaineridentifier="">
+  <Item name="" identifier="deep_exoskeleton_ast_rivet" subcategory="deep_exo" category="Diving,Equipment" tags="diving,deepdiving,deepdivinglarge,divinggear_wearableindoors,human,deep_ammobackpack" scale="0.45" fireproof="true" description="" isshootable="true" allowdroppingonswapwith="diving" impactsoundtag="impact_metal_heavy" botpriority="0.01" cargocontaineridentifier="">
     <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="10">
       <RequiredItem identifier="deep_tungsten_phy" amount="32" />
       <RequiredItem identifier="engineeringplastic" amount="16" />
       <RequiredItem identifier="fpgacircuit" amount="8" />
-      <RequiredItem identifier="deep_exoskeleton_ast_rivet_design" amount="1" />
+      <RequiredItem identifier="deep_exoskeleton_ast_rivet_design" mincondition="0.0" />
     </Fabricate>
     <Deconstruct time="10">
       <Item identifier="deep_tungsten_phy" amount="16" />
@@ -33,8 +33,8 @@
       <sprite name="Exosuit Left Leg" texture="%ModDir%/SupporterPack/jobgear/exoskeleton/AST.png" limb="LeftLeg" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" inheritsourcerect="false" sourcerect="160,262,103,197" origin="0.4,0.65" scale="0.75" />
       <sprite name="Exosuit Left Shoe" texture="%ModDir%/SupporterPack/jobgear/exoskeleton/AST.png" limb="LeftFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" origin="0.44,0.556" inheritsourcerect="false" sourcerect="161,476,123,44" scale="0.75" />
       <sprite name="Exosuit Right Shoe" texture="%ModDir%/SupporterPack/jobgear/exoskeleton/AST.png" limb="RightFoot" sound="footstep_armor_heavy" hidelimb="true" inherittexturescale="true" hideotherwearables="true" inheritorigin="false" origin="0.441,0.556" inheritsourcerect="false" sourcerect="1,467,123,56" scale="0.75" inheritlimbdepth="true" />
-      <StatusEffect type="OnWearing" target="Character" OxygenAvailable="-100.0" UseHullOxygen="false" />
-      <StatusEffect type="OnWearing" target="Character" LowPassMultiplier="0.5" HideFace="true" ObstructVisionAmount="0.5" PressureProtection="15000.0" setvalue="true" disabledeltatime="true">
+      <!-- PUCS氧气逻辑：默认呼吸舱内氧气（水中无法使用舱内氧气，需氧气瓶供氧） -->
+      <StatusEffect type="OnWearing" target="Character" UseHullOxygen="true" LowPassMultiplier="0.5" HideFace="true" ObstructVisionAmount="0.5" PressureProtection="15000.0" setvalue="true" disabledeltatime="true">
         <Sound file="Content/Items/Diving/DivingSuitLoop1.ogg" range="250" loop="true" />
         <Sound file="Content/Items/Diving/DivingSuitLoop2.ogg" range="250" loop="true" />
         <TriggerAnimation Type="Walk" FileName="HumanWalkExosuit" priority="1" ExpectedSpecies="Human" />
@@ -50,7 +50,7 @@
       </StatusEffect>
       <StatusEffect type="NotInWater" target="This" comparison="and" setvalue="true">
         <Conditional speed="gt 0.2" />
-        <sound file="%ModDir%/SupporterPack/jobgear/sound/bigshield.ogg" type="OnActive" range="800.0" volumeproperty="Speed" volume="0.5" loop="true" frequencymultiplier="0.8"/>
+        <sound file="%ModDir%/SupporterPack/jobgear/sound/bigshield.ogg" range="800.0" volumeproperty="Speed" volume="0.5" loop="true" frequencymultiplier="0.8"/>
       </StatusEffect>
       <StatusEffect type="InWater" target="This" comparison="and" setvalue="true" >
         <Conditional speed="gt 0.2" />
@@ -66,9 +66,40 @@
       <damagemodifier armorsector="0.0,360.0" afflictionidentifiers="huskinfection" damagemultiplier="0" damagesound="ricochet" />
       <damagemodifier armorsector="0.0,360.0" afflictiontypes="infection" damagemultiplier="0" damagesound="ricochet" />
       <StatValue stattype="FlowResistance" value="1.0" />
-      <StatValue stattype="MovementSpeed" value="-0.3" />
+      <StatValue stattype="MovementSpeed" value="-0.2" />
       <StatValue stattype="SwimmingSpeed" value="0.6" />
       <SkillModifier skillidentifier="weapons" skillvalue="-30" />
+      <!-- consume oxygen if not in water and there's not enough oxygen in the hull -->
+      <StatusEffect type="OnWearing" target="Contained" UseHullOxygen="false" Condition="-0.3" comparison="And" targetslot="0">
+        <Conditional targetcontainer="true" targetgrandparent="true" IsDead="false" />
+        <Conditional targetcontainer="true" targetgrandparent="true" DecreasedOxygenConsumption="lt 99" />
+        <Conditional targetcontainer="true" targetgrandparent="true" HullOxygenPercentage="lt 50" />
+        <Conditional targetcontainer="true" targetgrandparent="true" NeedsAir="true" />
+        <Conditional InWater="false" />        
+        <RequiredItem items="oxygensource" type="Contained" />
+      </StatusEffect>
+      <!-- consume oxygen if in water -->
+      <StatusEffect type="OnWearing" target="Contained" UseHullOxygen="false" Condition="-0.3" comparison="And" targetslot="0">
+        <Conditional targetcontainer="true" targetgrandparent="true" IsDead="false" />
+        <Conditional targetcontainer="true" targetgrandparent="true" DecreasedOxygenConsumption="lt 99" />
+        <Conditional targetcontainer="true" targetgrandparent="true" NeedsAir="true" />
+        <Conditional InWater="true" />
+        <RequiredItem items="oxygensource" type="Contained" />
+      </StatusEffect>
+      <ItemComponent IsActiveConditionalComparison="Or">
+        <IsActive HullOxygenPercentage="lt 50" />
+        <IsActive InWater="eq true" />
+        <StatusEffect type="OnActive" target="Contained,Character" comparison="And">
+          <RequiredItem items="oxygensource" type="Contained" />
+          <Conditional condition="lt 5.0" />
+          <Sound file="Content/Items/WarningBeepSlow.ogg" range="250" loop="true"/>
+        </StatusEffect>
+        <StatusEffect type="OnActive" target="Contained" playsoundonrequireditemfailure="true">
+          <RequiredItem items="oxygensource" type="Contained" matchonempty="true" />
+          <Conditional condition="lte 0.0" />
+          <Sound file="Content/Items/WarningBeep.ogg" range="250" loop="true"/>
+        </StatusEffect>
+      </ItemComponent>
     </Wearable>
     <ItemContainer capacity="0" hideitems="true" containedstateindicatorstyle="tank" containedstateindicatorslot="0">
       <SlotIcon slotindex="0" texture="Content/UI/StatusMonitorUI.png" sourcerect="64,448,64,64" origin="0.5,0.5" />
@@ -81,12 +112,8 @@
       <SubContainer capacity="1" maxstacksize="1">
         <Containable items="oxygensource,weldingtoolfuel" />
         <Containable items="oxygensource">
-          <StatusEffect type="OnWearing" target="Character" OxygenAvailable="1000.0" />
-          <StatusEffect type="OnWearing" target="Contained" Condition="-0.05" comparison="And">
-            <Conditional TargetContainer="true" TargetGrandparent="true" IsDead="false" />
-            <Conditional TargetContainer="true" TargetGrandparent="true" DecreasedOxygenConsumption="lt 99" />
-            <Conditional TargetContainer="true" TargetGrandparent="true" NeedsAir="true" />
-          </StatusEffect>
+          <!-- PUCS氧气逻辑：装入氧气瓶后停用舱内供氧，改由氧气瓶供氧；仅水中或舱内氧气<50%时消耗瓶内氧气 -->
+          <StatusEffect type="OnWearing" target="Contained,Character" UseHullOxygen="false" OxygenAvailable="1000.0" />
           <StatusEffect type="OnWearing" target="Contained">
             <Conditional condition="lt 5.0" />
             <Sound file="Content/Items/WarningBeepSlow.ogg" range="250" loop="true" />

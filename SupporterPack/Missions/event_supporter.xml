@@ -1,0 +1,278 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- 支持包独有事件: 猪咪增援完整链条(移植自主模组 event.xml L725-980)。
+     链条: end_2 经RNG二选一至 team1_2/team2_2, 全灭后触发 end_3, 经RNG二选一至 team1_3/team2_3,
+           全灭后依次触发 team1_4、team1_5、team1_6, 最终触发 complete。
+     内部 TriggerEventAction 引用全部指向本包 deep_sp_ 副本, 链条与主模组完全隔离;
+     去除 commonness, 副本仅由任务 TriggerEvent 显式触发, 不会随机双发。
+     NPC/NPC集/对话文本/事件精灵仍引用主模组内容, 因为本包 filelist 对 Deep-Diving-Armory 是强制依赖;
+     MissionStateAction 的 missionidentifier 即本包任务 deep_destory_pigcatteam_nightmare_first。 -->
+<Randomevents>
+  <EventPrefabs>
+    <!-- 增援分发2: RNG 0.5 二选一 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_end_2">
+      <RNGAction Chance="0.5">
+        <Success>
+           <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team1_2" />
+        </Success>
+        <Failure>
+           <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team2_2" />
+        </Failure>
+      </RNGAction>
+    </ScriptedEvent>
+
+    <!-- 增援分发3: RNG 0.5 二选一 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_end_3">
+      <RNGAction Chance="0.5">
+        <Success>
+           <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team1_3" />
+        </Success>
+        <Failure>
+           <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team2_3" />
+        </Failure>
+      </RNGAction>
+    </ScriptedEvent>
+
+    <!-- 第二波增援A(7人, deep_pigcat_team): 全灭后触发分发3并推进任务状态到2 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team1_2">
+      <TagAction criteria="player" tag="player" />
+      <WaitAction time="5" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team1_2.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="10" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_huohuade" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_moonwolf" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_man" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_paidaxing" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_koishi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <!--<SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_alice" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />-->
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_luoweier" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_xiaohua" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction itemidentifier="deep_white_keycard" targetinventory="pigcatteam_2" targettag="deep_keycard"/>
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_2" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_end_3" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="2" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 第二波增援B(8人, deep_pigcat_team2): 全灭后触发分发3并推进任务状态到2 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team2_2">
+      <TagAction criteria="player" tag="player" />
+      <WaitAction time="5" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team2_2.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="10" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_qaz_75" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_qlocks" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_super_sitelin" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_feiyu" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_jiushang" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_xiaosong" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_xishen" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_zhuxi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction itemidentifier="deep_white_keycard" targetinventory="pigcatteam_2" targettag="deep_keycard"/>
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_2" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_end_3" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="2" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 第三波增援A(8人, deep_pigcat_team): 全灭后触发 team1_4 并推进任务状态到3 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team1_3">
+      <TagAction criteria="player" tag="player" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team1_3.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="5" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_binary" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_FL" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_heyuanmu" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_cat_master" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_baka" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_xiaochun" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_baixi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_ruarua" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_3" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team1_4" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="3" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 第三波增援B(7人, deep_pigcat_team2): 全灭后触发 team1_4 并推进任务状态到3 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team2_3">
+      <TagAction criteria="player" tag="player" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team2_3.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="5" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_ruangutou" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_wuming" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_qingning" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_xiaoguang" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_meilisi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_luosu" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_tinqianxi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_3" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_3" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team1_4" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="3" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 第四波增援(6人): 全灭后触发 team1_5 并推进任务状态到4 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team1_4">
+      <TagAction criteria="player" tag="player" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team1_4.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="5" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_39" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_4" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_yangpai" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_4" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_mark" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_4" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_xuefeng" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_4" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_diluka" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_4" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_roger" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_4" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_4" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team1_5" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="4" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 第五波增援(6人): 全灭后触发 team1_6 并推进任务状态到5 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team1_5">
+      <TagAction criteria="player" tag="player" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team1_5.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="5" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_noob" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_5" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_top" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_5" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_handong" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_5" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_ludao" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_5" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_douzi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_5" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_pigbig" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_5" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_5" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_team1_6" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="5" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 第六波增援(6人): 全灭后触发 complete 并推进任务状态到6 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_team1_6">
+      <TagAction criteria="player" tag="player" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_team1_6.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+      <WaitAction time="5" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_yangtuo" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_6" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_ben" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_6" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_rat_snake" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_6" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_50bro" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_6" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_baidi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_6" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+      <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_xianbei" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_6" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
+      <WaitAction time="1" />
+
+      <Label name="deep_all_reinforce1_alive" />
+      <CountTargetsAction targettag="pigcatteam_6" MaxAmount="0">
+        <Success>
+          <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_complete" />
+          <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="6" />
+        </Success>
+        <Failure>
+          <WaitAction time="1" />
+          <Goto name="deep_all_reinforce1_alive" />
+        </Failure>
+      </CountTargetsAction>
+    </ScriptedEvent>
+
+    <!-- 增援链终点: 仅对话 -->
+    <ScriptedEvent identifier="deep_sp_pigcat_reinforce_complete">
+      <TagAction criteria="player" tag="player" />
+      <ConversationAction text="EventText.deep_pigcat_reinforce_complete.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
+    </ScriptedEvent>
+  </EventPrefabs>
+</Randomevents>

@@ -36,6 +36,7 @@
   <Item file="%ModDir%/SupporterPack/Jobgear/exoskeleton.xml" />
   <Item file="%ModDir%/SupporterPack/Jobgear/alice_exo.xml" />
   <Missions file="%ModDir%/SupporterPack/Missions/mission_pigcat_nightmare.xml" />
+  <RandomEvents file="%ModDir%/SupporterPack/Missions/event_supporter.xml" />
   <NPCSets file="%ModDir%/SupporterPack/NPC/Pigcat/Pigcat1.xml" />
   <NPCSets file="%ModDir%/SupporterPack/NPC/Pigcat/Pigcat2.xml" />
   <Sounds file="%ModDir%/SupporterPack/music/music.xml" />

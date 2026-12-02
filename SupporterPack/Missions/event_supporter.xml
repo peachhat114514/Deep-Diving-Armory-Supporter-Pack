@@ -272,6 +272,7 @@
     <!-- 增援链终点: 仅对话 -->
     <ScriptedEvent identifier="deep_sp_pigcat_reinforce_complete">
       <TagAction criteria="player" tag="player" />
+      <SpawnAction itemidentifier="deep_exoskeleton_ast_rivet_design" targetinventory="player" targettag="deep_exoskeleton_ast_rivet_design"/>
       <ConversationAction text="EventText.deep_pigcat_reinforce_complete.c1" dialogtype="Small" eventsprite="deep_pigcat_reinforce_end"/>
     </ScriptedEvent>
   </EventPrefabs>

@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <npcsets>
     <npcset identifier="deep_pigcat_team2">
-        <npc identifier="deep_pigcat_team2_qaz_75" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_qaz_75" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -75,7 +75,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_qlocks" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_qlocks" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -138,7 +138,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_super_sitelin" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_super_sitelin" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -209,7 +209,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_feiyu" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_feiyu" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -278,7 +278,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_jiushang" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_jiushang" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -346,7 +346,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_xiaosong" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_xiaosong" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -415,7 +415,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_xishen" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_xishen" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -485,7 +485,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_ruangutou" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_ruangutou" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -550,7 +550,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_wuming" commonness="0" tags="bandit" moduleflags="crewmodule" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_wuming" commonness="0" tags="bandit" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -631,7 +631,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_qingning" commonness="0" tags="bandit" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_qingning" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -693,7 +693,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_xiaoguang" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_xiaoguang" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -767,7 +767,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_meilisi" commonness="0" tags="bandit" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_meilisi" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -833,7 +833,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_luosu" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_luosu" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -905,7 +905,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_tinqianxi" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_tinqianxi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="deep_tactical_visor" equip="true" />
@@ -984,7 +984,7 @@
 
             </ItemSet>
         </npc>
-        <npc identifier="deep_pigcat_team2_zhuxi" commonness="0" tags="bandit,HideInThermalGoggles" moduleflags="crewmodule" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team2_zhuxi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" skillmultiplier="20" findweaponsrange="2000">
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />

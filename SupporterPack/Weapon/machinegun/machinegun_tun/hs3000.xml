@@ -47,15 +47,15 @@
       <StatValue stattype="MovementSpeed" value="-0.2" />
     </Holdable>
     <Wearable slots="Bag" msg="ItemMsgPickUpUse" canbeselected="false" canbepicked="true" pickkey="Use">
-      <sprite texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" canbehiddenbyotherwearables="false" sourcerect="18,21,541,151" rotation="90" inheritlimbdepth="false" depth="0.2" limb="Torso" scale="0.3" origin="0.5,0.95" />
+      <sprite texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" canbehiddenbyotherwearables="false" sourcerect="18,21,541,151" rotation="90" inheritlimbdepth="false" depth="0.2" limb="Torso" scale="0.27" origin="0.5,0.95" />
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Wearable>
-    <SwitchableRangedWeapon reload="0.02" weapondamagemodifier="1" holdtrigger="true" barrelpos="270,6.5" spread="8" unskilledspread="16" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.5" switchableSlots="0" switchableFiremodes="Auto,Auto" firemodeswitchkey="V" >
+    <SwitchableRangedWeapon reload="0.02" weapondamagemodifier="1" holdtrigger="true" barrelpos="270,6.5" spread="4" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.5" switchableSlots="0" switchableFiremodes="Auto,Auto" firemodeswitchkey="V" >
       <!-- VCE检测 -->
       <Crosshair texture="%ModDir%/SupporterPack/weapon/sight/frontsight.png" sourcerect="8,0,253,249" />
       <CrosshairPointer texture="%ModDir%/SupporterPack/weapon/sight/frontsight.png" sourcerect="273,0,245,249" />
-      <ParticleEmitter particle="deep_muzzleflash" particleamount="1" velocitymin="0" velocitymax="0" />
-      <ParticleEmitter particle="deep_plasmaspark" particlespersecond="10" anglemin="-20" anglemax="20" velocitymin="100" velocitymax="800" />
+      <ParticleEmitter particle="deep_muzzleflash" particleamount="1" particlespersecond="1" velocitymin="0" velocitymax="0" />
+      <ParticleEmitter particle="deep_plasmaspark" particlespersecond="1" anglemin="-20" anglemax="20" velocitymin="100" velocitymax="800" />
       <ChargeSound file="Content/Items/Weapons/CHAINGUN_chargeUp_loop.ogg" volume="2" frequencymultiplier="0.8" range="500" />
       <Sound file="%ModDir%/SupporterPack/weapon/ammo/hs3000.ogg" type="OnUse" range="3000" selectionmode="Random" />
       <Sound file="%ModDir%/SupporterPack/weapon/ammo/hs3000.ogg" type="OnUse" range="3000" frequencymultiplier="0.95" />
@@ -73,12 +73,12 @@
       <StatusEffect type="OnBroken" target="This" disableDeltaTime="true" condition="50" delay="3" setvalue="true"></StatusEffect>
       <!-- 枪械过热卡壳 -->
       <StatusEffect type="OnUse" target="This">
-        <ParticleEmitter particle="deep_casingfirearm_556" particleamount="1" anglemin="0" anglemax="150" velocitymin="0" velocitymax="250" CopyEntityAngle="true" />
-        <Explosion range="150.0" force="0.1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="10" />
+        <ParticleEmitter particle="deep_casingfirearm_556" particleamount="1" particlespersecond="1" anglemin="0" anglemax="150" velocitymin="0" velocitymax="250" CopyEntityAngle="true" />
+        <!--<Explosion range="150.0" force="0.1" shockwave="false" smoke="false" flames="false" sparks="false" underwaterbubble="false" camerashake="10" />-->
       </StatusEffect>
       <StatusEffect type="NotInWater" target="This">
         <Conditional Condition="lt 50" />
-        <ParticleEmitter particle="fleshsmoke" particlespersecond="2" scalemin="1" scalemax="2" />
+        <ParticleEmitter particle="fleshsmoke" particlespersecond="1" scalemin="1" scalemax="2" />
       </StatusEffect>
       <!--"Use" contained magazine to spawn projectiles.-->
       <StatusEffect type="OnUse" target="Contained">

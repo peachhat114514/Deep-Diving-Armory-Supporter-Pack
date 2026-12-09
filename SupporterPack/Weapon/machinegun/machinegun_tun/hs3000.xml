@@ -50,7 +50,7 @@
       <sprite texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" canbehiddenbyotherwearables="false" sourcerect="18,21,541,151" rotation="90" inheritlimbdepth="false" depth="0.2" limb="Torso" scale="0.27" origin="0.5,0.95" />
       <StatValue stattype="MovementSpeed" value="-0.1" />
     </Wearable>
-    <SwitchableRangedWeapon reload="0.02" weapondamagemodifier="1" holdtrigger="true" barrelpos="270,6.5" spread="4" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.5" switchableSlots="0" switchableFiremodes="Auto,Auto" firemodeswitchkey="V" >
+    <SwitchableRangedWeapon reload="0.02" weapondamagemodifier="1.5" holdtrigger="true" barrelpos="270,6.5" spread="4" unskilledspread="8" combatPriority="80" drawhudwhenequipped="true" crosshairscale="0.5" switchableSlots="0" switchableFiremodes="Auto,Auto" firemodeswitchkey="V" >
       <!-- VCE检测 -->
       <Crosshair texture="%ModDir%/SupporterPack/weapon/sight/frontsight.png" sourcerect="8,0,253,249" />
       <CrosshairPointer texture="%ModDir%/SupporterPack/weapon/sight/frontsight.png" sourcerect="273,0,245,249" />

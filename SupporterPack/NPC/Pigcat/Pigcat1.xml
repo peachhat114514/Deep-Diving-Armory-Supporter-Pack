@@ -2,6 +2,9 @@
 <npcsets>
     <npcset identifier="deep_pigcat_team">
         <npc identifier="deep_pigcat_team_peachhat" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -34,7 +37,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_mk17_peach">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
@@ -44,7 +47,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="extended_barrel" />
@@ -55,8 +58,8 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
-                <Item identifier="deep_9x19_virtual_50_glock" amount="1" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
+                <Item identifier="deep_9x19_virtual_50_glock" amount="1" loadoutammo="9x19round_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -77,6 +80,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_FL" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -106,7 +112,7 @@
                 </Item>
 
                 <Item identifier="deep_ASH">
-                    <Item identifier="deep_127x55_virtual_20_ash" />
+                    <Item identifier="deep_127x55_virtual_20_ash" loadoutammo="127x55round_FU" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="deep_laser" />
                     <Item identifier="3x_sight" />
@@ -115,13 +121,13 @@
                 </Item>
 
                 <Item identifier="deep_deserteagle">
-                    <Item identifier="deep_50ae_virtual_7_de" />
+                    <Item identifier="deep_50ae_virtual_7_de" loadoutammo="50aeround_phy" />
                 </Item>
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_127x55_virtual_20_ash" amount="8" />
-                <Item identifier="deep_50ae_virtual_7_de" amount="4" />
+                <Item identifier="deep_127x55_virtual_20_ash" amount="8" loadoutammo="127x55round_FU" />
+                <Item identifier="deep_50ae_virtual_7_de" amount="4" loadoutammo="50aeround_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -141,6 +147,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_moonwolf" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -165,7 +174,7 @@
                     <!--医疗品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_762x51_virtual_50_m14" amount="4" />
+                    <Item identifier="deep_762x51_virtual_50_m14" amount="4" loadoutammo="762x51round_M993" />
                     <!--弹药-->
 
                     <!--奖励品-->
@@ -182,7 +191,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_m14ebr_moonwolf">
-                    <Item identifier="deep_762x51_virtual_50_m14" />
+                    <Item identifier="deep_762x51_virtual_50_m14" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="deep_laser" />
                     <Item identifier="8x_sight" />
@@ -210,6 +219,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_renhan" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -240,7 +252,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_pp19">
-                    <Item identifier="deep_9x18_virtual_64_bizon" />
+                    <Item identifier="deep_9x18_virtual_64_bizon" loadoutammo="9x18round_phy" />
                     <Item identifier="holographic_sight" />
                     <Item identifier="deep_flash_hider" />
                     <Item identifier="deep_laser" />
@@ -250,7 +262,7 @@
                 <Item identifier="stunbaton">
                     <Item identifier="deep_nuclear_battery" />
                 </Item>
-                <Item identifier="deep_9x18_virtual_64_bizon" amount="6" />
+                <Item identifier="deep_9x18_virtual_64_bizon" amount="6" loadoutammo="9x18round_phy" />
                 <!--武器-->
 
                 <!--天赋-->
@@ -262,6 +274,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_thesun" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -313,7 +328,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_rpd_thesun">
-                    <Item identifier="deep_762x39_virtual_100_redsun" />
+                    <Item identifier="deep_762x39_virtual_100_redsun" loadoutammo="762x39round_BP" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
@@ -328,7 +343,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x39_virtual_100_redsun" amount="4" />
+                <Item identifier="deep_762x39_virtual_100_redsun" amount="4" loadoutammo="762x39round_BP" />
                 <Item identifier="40mmchemgrenade" amount="4" />
                 <!--弹药-->
 
@@ -349,6 +364,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_ben" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -382,7 +400,7 @@
                     <Item identifier="deep_gauss_mag" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="extended_barrel" />
@@ -394,7 +412,7 @@
 
                 <!--弹药-->
                 <Item identifier="deep_gauss_mag" amount="1" />
-                <Item identifier="deep_9x19_virtual_50_glock" amount="2" />
+                <Item identifier="deep_9x19_virtual_50_glock" amount="2" loadoutammo="9x19round_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -414,6 +432,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_yangpai" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -453,7 +474,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_sa58_sheep">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="chip_bodyshot" />
                     <Item identifier="chip_improved_barrel" />
                 </Item>
@@ -467,7 +488,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -488,6 +509,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baka" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -520,7 +544,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_vhs_d3_baka">
-                    <Item identifier="deep_556x45_virtual_30_stanag" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" loadoutammo="556x45round_SSA_AP" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="chip_improved_barrel" />
@@ -529,7 +553,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_556x45_virtual_30_stanag" amount="8" />
+                <Item identifier="deep_556x45_virtual_30_stanag" amount="8" loadoutammo="556x45round_SSA_AP" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -550,6 +574,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_pigbig" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -584,7 +611,7 @@
                     <Item identifier="chip_bodyshot" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="extended_barrel" />
@@ -596,7 +623,7 @@
 
                 <!--弹药-->
                 <Item identifier="deep_three_mag" amount="4" />
-                <Item identifier="deep_9x19_virtual_50_glock" amount="2" />
+                <Item identifier="deep_9x19_virtual_50_glock" amount="2" loadoutammo="9x19round_phy" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -612,6 +639,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_mark" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -646,7 +676,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="extended_barrel" />
@@ -658,7 +688,7 @@
 
                 <!--弹药-->
                 <Item identifier="deep_meteorite_mag" amount="2" />
-                <Item identifier="deep_9x19_virtual_50_glock" amount="2" />
+                <Item identifier="deep_9x19_virtual_50_glock" amount="2" loadoutammo="9x19round_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -678,6 +708,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xiaohua" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -700,8 +733,8 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_50beowulf_virtual_10_ar50" amount="6" />
-                    <Item identifier="deep_9x19_virtual_50_glock" amount="3" />
+                    <Item identifier="deep_50beowulf_virtual_10_ar50" amount="6" loadoutammo="50beowulfround_AP" />
+                    <Item identifier="deep_9x19_virtual_50_glock" amount="3" loadoutammo="9x19round_phy" />
                     <!--弹药-->
                 </Item>
                 <Item identifier="deep_fort_t5" equip="true">
@@ -722,7 +755,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_ar15_50_xiaohua">
-                    <Item identifier="deep_50beowulf_virtual_10_ar50" />
+                    <Item identifier="deep_50beowulf_virtual_10_ar50" loadoutammo="50beowulfround_AP" />
                     <Item identifier="corner_grip" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
@@ -731,7 +764,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="deep_flash_hider" />
@@ -761,6 +794,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_rat_snake" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -784,7 +820,7 @@
                     <!--奖励品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_792x57_virtual_75_mg" amount="2" />
+                    <Item identifier="deep_792x57_virtual_75_mg" amount="2" loadoutammo="792x57round_AP" />
                     <!--弹药-->
                 </Item>
 
@@ -792,7 +828,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_mg42">
-                    <Item identifier="deep_792x57_virtual_75_mg" />
+                    <Item identifier="deep_792x57_virtual_75_mg" loadoutammo="792x57round_AP" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
@@ -818,6 +854,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_kuai" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -845,7 +884,7 @@
                     <!--奖励品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_9x39_virtual_30_mod4" amount="6" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" amount="6" loadoutammo="9x39round_ap" />
                     <Item identifier="deep_12shell_ap" amount="24" />
                     <!--弹药-->
 
@@ -859,7 +898,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
                     <Item identifier="oblique_grips" />
@@ -901,6 +940,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_ruarua" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -932,7 +974,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_m82a1" equip="true">
-                    <Item identifier="deep_127x99_virtual_10_m82a1" />
+                    <Item identifier="deep_127x99_virtual_10_m82a1" loadoutammo="127x99round_phy" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="8x_sight" />
                     <Item identifier="chip_headshot" />
@@ -941,7 +983,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_127x99_virtual_10_m82a1" amount="4" />
+                <Item identifier="deep_127x99_virtual_10_m82a1" amount="4" loadoutammo="127x99round_phy" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -957,6 +999,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_alice" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -988,7 +1033,7 @@
                     <Item identifier="deep_xm25_abhe_mag" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="extended_barrel" />
@@ -1000,7 +1045,7 @@
 
                 <!--弹药-->
                 <Item identifier="deep_xm25_abhe_mag" amount="1" />
-                <Item identifier="deep_9x19_virtual_50_glock" amount="2" />
+                <Item identifier="deep_9x19_virtual_50_glock" amount="2" loadoutammo="9x19round_phy" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -1016,6 +1061,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xuefeng" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1055,14 +1103,14 @@
 
                 <!--武器-->
                 <Item identifier="deep_mkb42h">
-                    <Item identifier="deep_792x33_virtual_30_mkb42h" />
+                    <Item identifier="deep_792x33_virtual_30_mkb42h" loadoutammo="792x33round_phy" />
                     <Item identifier="chip_unstable_gunpowder" />
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_792x33_virtual_30_mkb42h" amount="8" />
+                <Item identifier="deep_792x33_virtual_30_mkb42h" amount="8" loadoutammo="792x33round_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -1082,6 +1130,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_cat_master" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1117,7 +1168,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_qbz_192">
-                    <Item identifier="deep_58x42_virtual_30_qbz" />
+                    <Item identifier="deep_58x42_virtual_30_qbz" loadoutammo="58x42round_du" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="thermalgoggles_sight_6x" />
@@ -1128,7 +1179,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_58x42_virtual_30_qbz" amount="8" />
+                <Item identifier="deep_58x42_virtual_30_qbz" amount="8" loadoutammo="58x42round_du" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -1148,6 +1199,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_koishi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1212,6 +1266,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_binary" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1246,7 +1303,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_qbz95_chixiao">
-                    <Item identifier="deep_58x42_virtual_30_qbz" />
+                    <Item identifier="deep_58x42_virtual_30_qbz" loadoutammo="58x42round_ap" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
@@ -1256,7 +1313,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_mac10">
-                    <Item identifier="deep_45acp_virtual_30_mac" />
+                    <Item identifier="deep_45acp_virtual_30_mac" loadoutammo="45acpround_phy" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="1_3x_sight" />
@@ -1266,8 +1323,8 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_58x42_virtual_30_qbz" amount="8" />
-                <Item identifier="deep_45acp_virtual_30_mac" amount="4" />
+                <Item identifier="deep_58x42_virtual_30_qbz" amount="8" loadoutammo="58x42round_ap" />
+                <Item identifier="deep_45acp_virtual_30_mac" amount="4" loadoutammo="45acpround_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -1288,6 +1345,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_taidian" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1322,7 +1382,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_g3a3">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
@@ -1333,7 +1393,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -1349,6 +1409,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_heyuanmu" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1381,7 +1444,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_g3a3">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
@@ -1392,7 +1455,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -1408,6 +1471,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_douzi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1438,7 +1504,7 @@
                     <!--奖励品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_792x57_virtual_75_mg" amount="2" />
+                    <Item identifier="deep_792x57_virtual_75_mg" amount="2" loadoutammo="792x57round_AP" />
                     <!--弹药-->
 
                     <!--战术设备-->
@@ -1452,7 +1518,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_mg42" equip="true">
-                    <Item identifier="deep_792x57_virtual_75_mg" />
+                    <Item identifier="deep_792x57_virtual_75_mg" loadoutammo="792x57round_AP" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
@@ -1481,6 +1547,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_man" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1518,20 +1587,20 @@
 
                 <!--武器-->
                 <Item identifier="deep_mg42" equip="true">
-                    <Item identifier="deep_792x57_virtual_75_mg" />
+                    <Item identifier="deep_792x57_virtual_75_mg" loadoutammo="792x57round_AP" />
                     <Item identifier="red_sight" />
                     <Item identifier="chip_bodyshot" />
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="red_sight" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="chip_bodyshot" />
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="red_sight" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="chip_bodyshot" />
@@ -1540,8 +1609,8 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_792x57_virtual_75_mg" amount="2" />
-                <Item identifier="deep_9x39_virtual_30_mod4" amount="16" />
+                <Item identifier="deep_792x57_virtual_75_mg" amount="2" loadoutammo="792x57round_AP" />
+                <Item identifier="deep_9x39_virtual_30_mod4" amount="16" loadoutammo="9x39round_ap" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -1568,6 +1637,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_diluka" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1599,7 +1671,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_m60" equip="true">
-                    <Item identifier="deep_762x51_virtual_100_m60" amount="1" />
+                    <Item identifier="deep_762x51_virtual_100_m60" amount="1" loadoutammo="762x51round_depleted_uranium" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
                     <Item identifier="chip_bodyshot" />
@@ -1607,7 +1679,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_100_m60" amount="2" />
+                <Item identifier="deep_762x51_virtual_100_m60" amount="2" loadoutammo="762x51round_depleted_uranium" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -1623,6 +1695,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_tuanzi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1655,7 +1730,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_AK15">
-                    <Item identifier="deep_762x39_virtual_30_ak103" />
+                    <Item identifier="deep_762x39_virtual_30_ak103" loadoutammo="762x39round_MAI_AP" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="deep_laser" />
                     <Item identifier="spreadflashlight" />
@@ -1665,7 +1740,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_m500Magnum">
-                    <Item identifier="deep_50sw_virtual_5_m500" />
+                    <Item identifier="deep_50sw_virtual_5_m500" loadoutammo="50swround_phy" />
                     <Item identifier="spreadflashlight_small" />
                     <Item identifier="1_3x_sight" />
                     <Item identifier="chip_headshot" />
@@ -1674,8 +1749,8 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x39_virtual_30_ak103" amount="6" />
-                <Item identifier="deep_50sw_virtual_5_m500" amount="6" />
+                <Item identifier="deep_762x39_virtual_30_ak103" amount="6" loadoutammo="762x39round_MAI_AP" />
+                <Item identifier="deep_50sw_virtual_5_m500" amount="6" loadoutammo="50swround_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -1696,6 +1771,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_roger" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1723,8 +1801,8 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_556x45_virtual_30_stanag" amount="8" />
-                    <Item identifier="deep_338lm_virtual_10_awm" amount="4" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" amount="8" loadoutammo="556x45round_SSA_AP" />
+                    <Item identifier="deep_338lm_virtual_10_awm" amount="4" loadoutammo="338lmround_AP" />
                     <!--弹药-->
                 </Item>
                 <Item identifier="deep_mobile_shield" equip="true" />
@@ -1732,11 +1810,11 @@
 
                 <!--武器-->
                 <Item identifier="deep_g36c_roger">
-                    <Item identifier="deep_556x45_virtual_30_stanag" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" loadoutammo="556x45round_SSA_AP" />
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_AWM">
-                    <Item identifier="deep_338lm_virtual_10_awm" />
+                    <Item identifier="deep_338lm_virtual_10_awm" loadoutammo="338lmround_AP" />
                     <Item identifier="deep_laser" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="8x_sight" />
@@ -1761,6 +1839,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_yangtuo" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1782,7 +1863,7 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_50sw_virtual_5_m500" amount="8" />
+                    <Item identifier="deep_50sw_virtual_5_m500" amount="8" loadoutammo="50swround_phy" />
                     <!--弹药-->
                 </Item>
                 <Item identifier="deep_fort_t5" equip="true">
@@ -1802,7 +1883,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_m500Magnum">
-                    <Item identifier="deep_50sw_virtual_5_m500" amount="1" />
+                    <Item identifier="deep_50sw_virtual_5_m500" amount="1" loadoutammo="50swround_phy" />
                     <Item identifier="3x_sight" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="chip_bodyshot" />
@@ -1830,6 +1911,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xiaolongbao" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1900,6 +1984,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baixi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -1933,8 +2020,8 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_762x54r_virtual_5_m1891" amount="4" />
-                    <Item identifier="deep_58x42_virtual_30_qbz" amount="6" />
+                    <Item identifier="deep_762x54r_virtual_5_m1891" amount="4" loadoutammo="762x54rround_phy" />
+                    <Item identifier="deep_58x42_virtual_30_qbz" amount="6" loadoutammo="58x42round_fu" />
                     <!--弹药-->
 
                 </Item>
@@ -1942,13 +2029,13 @@
 
                 <!--武器-->
                 <Item identifier="deep_Mosin">
-                    <Item identifier="deep_762x54r_virtual_5_m1891" />
+                    <Item identifier="deep_762x54r_virtual_5_m1891" loadoutammo="762x54rround_phy" />
                     <Item identifier="thermalgoggles_sight_6x" />
                     <Item identifier="deep_laser" />
                     <Item identifier="chip_headshot" />
                 </Item>
                 <Item identifier="deep_qbz_191">
-                    <Item identifier="deep_58x42_virtual_30_qbz" />
+                    <Item identifier="deep_58x42_virtual_30_qbz" loadoutammo="58x42round_fu" />
                     <Item identifier="3x_sight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="corner_grip" />
@@ -1976,6 +2063,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_top" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2010,7 +2100,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_arx200">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
@@ -2021,7 +2111,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -2037,6 +2127,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_luoweier" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2065,8 +2158,8 @@
                     <!--奖励品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_127x99_virtual_10_gm6" amount="8" />
-                    <Item identifier="deep_57x28_virtual_20_fn57" amount="8" />
+                    <Item identifier="deep_127x99_virtual_10_gm6" amount="8" loadoutammo="127x99round_phy" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" amount="8" loadoutammo="57x28round_phy" />
                     <!--弹药-->
 
                     <!--爆破物-->
@@ -2085,7 +2178,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_gm6">
-                    <Item identifier="deep_127x99_virtual_10_gm6" />
+                    <Item identifier="deep_127x99_virtual_10_gm6" loadoutammo="127x99round_phy" />
                     <Item identifier="corner_grip" />
                     <Item identifier="8x_sight" />
                     <Item identifier="focusingflashlight" />
@@ -2094,7 +2187,7 @@
                     <Item identifier="chip_bodyshot" />
                 </Item>
                 <Item identifier="deep_fn57_mute">
-                    <Item identifier="deep_57x28_virtual_20_fn57" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" loadoutammo="57x28round_phy" />
                     <Item identifier="2.5x_sight" />
                     <Item identifier="spreadflashlight_small" />
                     <Item identifier="chip_unstable_gunpowder" />
@@ -2119,6 +2212,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baidi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2145,7 +2241,7 @@
                     <!--医疗品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_9x39_virtual_30_mod4" amount="8" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" amount="8" loadoutammo="9x39round_ap" />
                     <Item identifier="deep_40mmgrenade_he" amount="4" />
                     <!--弹药-->
                 </Item>
@@ -2159,7 +2255,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="vertical_grips_short" />
                     <Item identifier="deep_laser" />
                     <Item identifier="thermalgoggles_sight" />
@@ -2199,6 +2295,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_2r4g" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2234,7 +2333,7 @@
 
                     <!--弹药-->
                     <Item identifier="deep_40mmgrenade_he" amount="2" />
-                    <Item identifier="deep_9x39_virtual_30_mod4" amount="4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" amount="4" loadoutammo="9x39round_ap" />
                     <!--弹药-->
 
                 </Item>
@@ -2256,7 +2355,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="holographic_sight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="oblique_grips" />
@@ -2282,6 +2381,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_noob" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2308,7 +2410,7 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_556x45_virtual_30_stanag" amount="8" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" amount="8" loadoutammo="556x45round_SSA_AP" />
                     <!--弹药-->
 
                 </Item>
@@ -2321,7 +2423,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_sg556">
-                    <Item identifier="deep_556x45_virtual_30_stanag" amount="1" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" amount="1" loadoutammo="556x45round_SSA_AP" />
                     <Item identifier="red_sight" />
                     <Item identifier="deep_flash_hider" />
                     <Item identifier="chip_oc_gun" />
@@ -2352,6 +2454,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_handong" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2383,7 +2488,7 @@
 
                     <!--弹药-->
                     <Item identifier="deep_12shell_ap" amount="24" />
-                    <Item identifier="deep_57x28_virtual_20_fn57" amount="4" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" amount="4" loadoutammo="57x28round_phy" />
                     <!--弹药-->
 
                 </Item>
@@ -2432,6 +2537,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_cifang" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2462,8 +2570,8 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_762x51_virtual_20_kac" amount="8" />
-                    <Item identifier="deep_9x19_virtual_50_glock" amount="2" />
+                    <Item identifier="deep_762x51_virtual_20_kac" amount="8" loadoutammo="762x51round_M993" />
+                    <Item identifier="deep_9x19_virtual_50_glock" amount="2" loadoutammo="9x19round_phy" />
                     <!--弹药-->
 
                 </Item>
@@ -2474,7 +2582,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_SCAR-H_shield">
-                    <Item identifier="deep_762x51_virtual_20_kac" amount="1" />
+                    <Item identifier="deep_762x51_virtual_20_kac" amount="1" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
@@ -2484,7 +2592,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_glock18c">
-                    <Item identifier="deep_9x19_virtual_50_glock" />
+                    <Item identifier="deep_9x19_virtual_50_glock" loadoutammo="9x19round_phy" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="extended_barrel" />
@@ -2512,6 +2620,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_39" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2546,7 +2657,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_SCAR-H">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
@@ -2557,7 +2668,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -2573,6 +2684,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_huohuade" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2612,7 +2726,7 @@
                     <Item identifier="chip_improved_barrel" />
                 </Item>
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="holographic_sight" />
                     <Item identifier="vertical_grip" />
                     <Item identifier="deep_laser" />
@@ -2622,7 +2736,7 @@
 
                 <!--弹药-->
                     <Item identifier="ntw_20mm" amount="6" />
-                    <Item identifier="deep_9x39_virtual_30_mod4" amount="6" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" amount="6" loadoutammo="9x39round_ap" />
                     <!--弹药-->
 
                 <!--近战武器-->
@@ -2638,6 +2752,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_paidaxing" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2700,6 +2817,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_50bro" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2731,9 +2851,9 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_556x45_virtual_30_stanag" amount="4" />
-                    <Item identifier="deep_556x45_virtual_30_stanag" amount="4" />
-                    <Item identifier="deep_57x28_virtual_20_fn57" amount="4" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" amount="4" loadoutammo="556x45round_phy" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" amount="4" loadoutammo="556x45round_phy" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" amount="4" loadoutammo="57x28round_phy" />
                     <!--弹药-->
 
                 </Item>
@@ -2742,7 +2862,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_R4C">
-                    <Item identifier="deep_556x45_virtual_30_stanag" amount="1" />
+                    <Item identifier="deep_556x45_virtual_30_stanag" amount="1" loadoutammo="556x45round_phy" />
                     <Item identifier="vertical_grip" />
                     <Item identifier="deep_laser" />
                     <Item identifier="focusingflashlight" />
@@ -2752,7 +2872,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_fn57_mute">
-                    <Item identifier="deep_57x28_virtual_20_fn57" amount="1" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" amount="1" loadoutammo="57x28round_phy" />
                     <Item identifier="chip_headshot" />
                     <Item identifier="chip_oc_gun" />
                 </Item>
@@ -2775,6 +2895,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_ludao" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2809,7 +2932,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_arx200">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
@@ -2820,7 +2943,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="6" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="6" loadoutammo="762x51round_M993" />
                 <!--弹药-->
 
                 <!--近战武器-->
@@ -2836,6 +2959,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_godfatherkeha" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2865,8 +2991,8 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_127x55_virtual_20_ash" amount="6" />
-                    <Item identifier="deep_57x28_virtual_20_fn57" amount="4" />
+                    <Item identifier="deep_127x55_virtual_20_ash" amount="6" loadoutammo="127x55round_FU" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" amount="4" loadoutammo="57x28round_phy" />
                     <!--弹药-->
                 </Item>
 
@@ -2874,7 +3000,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_ASH">
-                    <Item identifier="deep_127x55_virtual_20_ash" amount="1" />
+                    <Item identifier="deep_127x55_virtual_20_ash" amount="1" loadoutammo="127x55round_FU" />
                     <Item identifier="corner_grip" />
                     <Item identifier="deep_laser" />
                     <Item identifier="spreadflashlight" />
@@ -2883,7 +3009,7 @@
                     <Item identifier="chip_oc_gun" />
                 </Item>
                 <Item identifier="deep_fn57_mute">
-                    <Item identifier="deep_57x28_virtual_20_fn57" amount="1" />
+                    <Item identifier="deep_57x28_virtual_20_fn57" amount="1" loadoutammo="57x28round_phy" />
                     <Item identifier="red_sight" />
                     <Item identifier="focusingflashlight_small" />
                     <Item identifier="chip_headshot" />
@@ -2909,6 +3035,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xiaochun" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2937,7 +3066,7 @@
                     <!--战术设备-->
 
                     <!--弹药-->
-                    <Item identifier="deep_338lm_virtual_10_awm" amount="4" />
+                    <Item identifier="deep_338lm_virtual_10_awm" amount="4" loadoutammo="338lmround_AP" />
                     <!--弹药-->
 
                     <!--爆破物-->
@@ -2949,7 +3078,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_AWM">
-                    <Item identifier="deep_338lm_virtual_10_awm" />
+                    <Item identifier="deep_338lm_virtual_10_awm" loadoutammo="338lmround_AP" />
                     <Item identifier="spreadflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="8x_sight" />
@@ -2974,6 +3103,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xianbei" commonness="0" tags="bandit" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -2999,13 +3131,13 @@
                     <!--奖励品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_9x39_virtual_30_mod4" amount="8" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" amount="8" loadoutammo="9x39round_ap" />
                     <!--弹药-->
                 </Item>
                 <!--装备-->
 
                 <Item identifier="deep_sr3m">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
                     <Item identifier="chip_bodyshot" />
@@ -3033,6 +3165,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_douzi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -3066,7 +3201,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_aa12" equip="true">
-                    <Item identifier="deep_12shell_virtual_25_aa12" />
+                    <Item identifier="deep_12shell_virtual_25_aa12" loadoutammo="deep_12shell_phy" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
@@ -3076,7 +3211,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_12shell_virtual_25_aa12" amount="4" />
+                <Item identifier="deep_12shell_virtual_25_aa12" amount="4" loadoutammo="deep_12shell_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -3096,6 +3231,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_fl_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -3128,7 +3266,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_arx200">
-                    <Item identifier="deep_762x51_virtual_20_kac" />
+                    <Item identifier="deep_762x51_virtual_20_kac" loadoutammo="762x51round_M993" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="deep_laser" />
                     <Item identifier="3x_sight" />
@@ -3145,7 +3283,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x51_virtual_20_kac" amount="4" />
+                <Item identifier="deep_762x51_virtual_20_kac" amount="4" loadoutammo="762x51round_M993" />
                 <Item identifier="deep_12shell_ap" amount="12" />
                 <!--弹药-->
 
@@ -3167,6 +3305,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baidi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -3193,7 +3334,7 @@
                     <!--医疗品-->
 
                     <!--弹药-->
-                    <Item identifier="deep_58x42_virtual_30_qbz" amount="8" />
+                    <Item identifier="deep_58x42_virtual_30_qbz" amount="8" loadoutammo="58x42round_ap" />
                     <Item identifier="deep_40mmgrenade_he" amount="4" />
                     <!--弹药-->
                 </Item>
@@ -3207,7 +3348,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_qbz_191">
-                    <Item identifier="deep_58x42_virtual_30_qbz" />
+                    <Item identifier="deep_58x42_virtual_30_qbz" loadoutammo="58x42round_ap" />
                     <Item identifier="vertical_grips_short" />
                     <Item identifier="deep_laser" />
                     <Item identifier="extended_barrel" />
@@ -3248,6 +3389,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_paidaxing_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -3302,6 +3446,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_renhan_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -3332,7 +3479,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_asvalmod4">
-                    <Item identifier="deep_9x39_virtual_30_mod4" />
+                    <Item identifier="deep_9x39_virtual_30_mod4" loadoutammo="9x39round_ap" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="deep_laser" />
                     <Item identifier="red_sight" />
@@ -3343,7 +3490,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_whiteeagle">
-                    <Item identifier="deep_50ae_virtual_7_de" />
+                    <Item identifier="deep_50ae_virtual_7_de" loadoutammo="50aeround_phy" />
                     <Item identifier="spreadflashlight_small" />
                     <Item identifier="red_sight" />
                     <Item identifier="chip_bodyshot" />
@@ -3352,8 +3499,8 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_9x39_virtual_30_mod4" amount="4" />
-                <Item identifier="deep_50ae_virtual_7_de" amount="4" />
+                <Item identifier="deep_9x39_virtual_30_mod4" amount="4" loadoutammo="9x39round_ap" />
+                <Item identifier="deep_50ae_virtual_7_de" amount="4" loadoutammo="50aeround_phy" />
                 <!--弹药-->
 
                 <!--爆破物-->
@@ -3373,6 +3520,9 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_thesun_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+            <ResistanceLimit>
+                <targetaffliction target="gunshotwound" limitmax="0.8" />
+            </ResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
@@ -3415,7 +3565,7 @@
 
                 <!--武器-->
                 <Item identifier="deep_rpd_thesun">
-                    <Item identifier="deep_762x39_virtual_100_redsun" />
+                    <Item identifier="deep_762x39_virtual_100_redsun" loadoutammo="762x39round_BP" />
                     <Item identifier="cqr_grips" />
                     <Item identifier="focusingflashlight" />
                     <Item identifier="deep_laser" />
@@ -3427,7 +3577,7 @@
                 <!--武器-->
 
                 <!--弹药-->
-                <Item identifier="deep_762x39_virtual_100_redsun" amount="4" />
+                <Item identifier="deep_762x39_virtual_100_redsun" amount="4" loadoutammo="762x39round_BP" />
                 <!--弹药-->
 
                 <!--爆破物-->

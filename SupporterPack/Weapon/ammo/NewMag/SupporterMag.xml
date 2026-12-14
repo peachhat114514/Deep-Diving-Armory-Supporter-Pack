@@ -109,6 +109,12 @@
     <VirtualizedMagazine MaxSize="10" AllowedAmmoTags="deep_338lm_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
     <ManualMagazineLoading />
+    <EquipEffects>
+      <Effect source="weapon" statskey="expansion_mag" blockedbydeepenemy="true">
+        <Stat stattype="WeaponsSkillBonus" value="-15" />
+        <Stat stattype="MovementSpeed" value="-0.1" />
+      </Effect>
+    </EquipEffects>
   </Item>
   <Item name="" identifier="deep_50beowulf_virtual_10_ar50" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="4" scale="0.28" health="10" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_50beowulf_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--

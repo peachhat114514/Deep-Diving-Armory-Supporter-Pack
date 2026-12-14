@@ -14,6 +14,7 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun45.png" sourcerect="791,13,215,218" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" sourcerect="18,465,541,151" depth="0.55" origin="0.5,0.5" />
+    <SpinningBarrels texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" sourcerect="986,807,24,288" origin="0.5,1.4" barrelcount="6" muzzleattop="false" pivot="-140,15" spindistance="45" depthdelta="0" maxspinspeed="1800" spinupaccel="2700" spindownaccel="900" triggertimeout="0.1" />
     <Body width="540" height="150" density="10" />
     <Holdable slots="RightHand" controlpose="true" holdpos="80,-40" holdangle="30" aimpos="80,-50" handle1="-240,30" pickkey="Select" msg="ItemMsgEquipSelect">
       <!-- 禁用机枪合约-->

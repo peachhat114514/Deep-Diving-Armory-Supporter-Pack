@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <Item name="" identifier="deep_exoskeleton_ast_rivet" subcategory="deep_exo" category="Diving,Equipment" tags="diving,deepdiving,deepdivinglarge,divinggear_wearableindoors,human,deep_ammobackpack" scale="0.45" fireproof="true" description="" isshootable="true" allowdroppingonswapwith="diving" impactsoundtag="impact_metal_heavy" botpriority="0.01" cargocontaineridentifier="">
     <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="10">
@@ -164,5 +164,6 @@
       </SubContainer>
     </ItemContainer>
     <aitarget maxsightrange="1500" />
+    <DeepArmor type="metal" level="10" ricochetchance="0.5" aftereffectmultiplier="0.2" ignoredamage="true" protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" targetidentifiers="damage" />
   </Item>
 </Items>

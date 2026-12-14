@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Items>
   <!-- UNIFORMS START -->
   <Item name="" identifier="deep_gersuit_female" InvulnerabletoDamage="true" subcategory="deep_suit" aliases="securityuniform" category="Equipment" tags="smallitem,clothing" fireproof="false" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
@@ -390,6 +390,7 @@
         <Containable items="smallitem" excludedidentifiers="deep_plate,deep_chip_armor,deep_plate_arm,toolbelt,toolbox,bandolier,deep_rig" hide="true" />
       </SubContainer>
     </ItemContainer>
+    <DeepArmor type="composite" level="2" aftereffectmultiplier="0.8" ignoredamage="true" enablecorrection="true" correctionaffliction="deep_bullet_injury" correctionmultiplier="0.1" isplatecarrier="true" protectionarea="Torso,Waist,LeftLeg,RightLeg" />
   </Item>
   <Item name="" identifier="deep_yan_suit" InvulnerabletoDamage="true" subcategory="deep_suit" aliases="securityuniform" category="Equipment" tags="smallitem,clothing" fireproof="false" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_soft">
     <Price baseprice="350" sold="false" buyingpricemultiplier="2.0" minamount="2" maxamount="2" canbespecial="true" minleveldifficulty="0" displaynonempty="false">

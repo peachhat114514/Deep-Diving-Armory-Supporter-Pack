@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" identifier="deep_vhs_d3_baka" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="smallautoweapon,smallitem,weapon,gun,gunsmith,mountableweapon,zoom3x,deep_condition_100,exotic_supply_create_4,deep_upgrade_tool_tun_phy" Scale="0.22" impactsoundtag="impact_metal_light" health="130">
+  <Item name="" identifier="deep_vhs_d3_baka" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="smallautoweapon,smallitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100,exotic_supply_create_4,deep_upgrade_tool_tun_phy" zoommultiplier="0.3" Scale="0.22" impactsoundtag="impact_metal_light" health="130">
     <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="10">
       <RequiredSkill identifier="weapons" level="80" />
       <RequiredItem identifier="tungsten_phy_barrel" />

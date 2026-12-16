@@ -38,7 +38,7 @@
       </StatusEffect>
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
-    <DamageFallOffAll inwatermultiplier="0.5" leviathanmultiplier="0.1" />
+    <DeepDamageFallOffAll deep_inwatermultiplier="0.5" deep_leviathanmultiplier="0.1" />
   </Item>
 
   <Item name="" identifier="izanagi_paidaxing_round_fu" category="Weapon" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="deep_round,deep_sniper_round,deep_headshot_gunshotwound_4" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
@@ -77,7 +77,7 @@
       </StatusEffect>
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
-    <DamageFallOffAll inwatermultiplier="0.5" leviathanmultiplier="0.1" />
+    <DeepDamageFallOffAll deep_inwatermultiplier="0.5" deep_leviathanmultiplier="0.1" />
   </Item>
 
   <Item name="" identifier="izanagi_paidaxing_round_ap" category="Weapon" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="deep_round,deep_sniper_round,deep_headshot_gunshotwound_4" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
@@ -116,7 +116,7 @@
       </StatusEffect>
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
-    <DamageFallOffAll inwatermultiplier="0.5" leviathanmultiplier="0.1" />
+    <DeepDamageFallOffAll deep_inwatermultiplier="0.5" deep_leviathanmultiplier="0.1" />
   </Item>
 
   <Item name="" identifier="deep_12shell_three" category="Weapon" maxstacksize="1" interactthroughwalls="true" cargocontaineridentifier="metalcrate" tags="smallitem,shotgunammo" impactsoundtag="impact_metal_light" hideinmenus="true" scale="0.5">
@@ -155,7 +155,7 @@
       </StatusEffect>
     </Projectile>
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
-    <DamageFallOffAll inwatermultiplier="0.5" leviathanmultiplier="0.1" />
+    <DeepDamageFallOffAll deep_falloffstartdistance="600" deep_falloffenddistance="1200" deep_mindamagemultiplier="0.05" deep_inwatermultiplier="0.5" deep_leviathanmultiplier="0.1" />
   </Item>
 
 </Items>

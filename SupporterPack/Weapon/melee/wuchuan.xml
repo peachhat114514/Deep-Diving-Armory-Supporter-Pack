@@ -17,7 +17,7 @@
     <Wearable slots="Bag" msg="ItemMsgEquipSelect" canbeselected="false" canbepicked="true" pickkey="Select">
       <sprite texture="%ModDir%/SupporterPack/weapon/melee/melee.png" canbehiddenbyotherwearables="false" sourcerect="20,5,477,109" rotation="270" inheritlimbdepth="false" depth="0.2" limb="Torso" scale="0.5" origin="0.5,0.3" />
     </Wearable>
-    <MeleeWeapon slots="RightHand+LeftHand" blocksplayers="true" nocollisionholdable="true" controlpose="true" holdpos="-20,-15" aimpos="40,-60" handle1="-70,-20" handle2="0,-20" holdangle="200" reload="1.2" range="75" combatPriority="200" msg="ItemMsgPickUpSelect">
+    <MeleeWeapon slots="RightHand+LeftHand" blocksplayers="true" deep_nocollisionholdable="true" controlpose="true" holdpos="-20,-15" aimpos="40,-60" handle1="-70,-20" handle2="0,-20" holdangle="200" reload="1.2" range="75" combatPriority="200" msg="ItemMsgPickUpSelect">
       <!-- 二战老兵合约-->
       <StatusEffect type="OnActive" delay="1" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
         <Conditional deep_contract_wwt_detect="gt 0.0" />
@@ -72,15 +72,15 @@
       <QualityStat stattype="StrikingPowerMultiplier" value="0.2" />
     </Quality>
     <aitarget sightrange="200" soundrange="100" fadeouttime="1" />
-    <EquipEffects>
-      <Effect source="held" statskey="deep_wuchuan_crouch" condition="hastalent=deep_talent_all|deep_talent_elite_enemy, crouched">
-        <Stat stattype="MeleeAttackSpeed" value="3" />
-        <Resistance id="damage" multiplier="0.2" source="deep_wuchuan_crouch" />
-      </Effect>
-      <Effect source="held" condition="hastalent=deep_talent_all|deep_talent_elite_enemy, crouched, vitalityratio&lt;=0.5">
-        <Flag name="IgnoredByEnemyAI" />
-      </Effect>
-    </EquipEffects>
+    <DeepEquipEffects>
+      <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch" deep_condition="hastalent=deep_talent_all|deep_talent_elite_enemy, crouched">
+        <DeepStat deep_stattype="MeleeAttackSpeed" deep_value="3" />
+        <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
+      </DeepEffect>
+      <DeepEffect deep_source="held" deep_condition="hastalent=deep_talent_all|deep_talent_elite_enemy, crouched, vitalityratio&lt;=0.5">
+        <DeepFlag deep_name="IgnoredByEnemyAI" />
+      </DeepEffect>
+    </DeepEquipEffects>
   </Item>
 
 </Items>

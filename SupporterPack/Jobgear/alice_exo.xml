@@ -86,7 +86,7 @@
       </TickBox>
     </CustomInterface>
     <StatusHUD drawhudwhenequipped="true" overlaycolor="0,0,0,0" range="3000" showdeadcharacters="false" showtexts="true"/>
-    <DeepArmor type="metal" level="10" ricochetchance="0.5" aftereffectmultiplier="0.1" penresistance="0.8" ignoredamage="true" enablecorrection="true" correctionaffliction="blunttrauma" correctionmultiplier="0.05" protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" targetidentifiers="damage" />
+    <DeepArmor deep_type="metal" deep_level="10" deep_ricochetchance="0.5" deep_aftereffectmultiplier="0.1" deep_penresistance="0.8" deep_ignoredamage="true" deep_enablecorrection="true" deep_correctionaffliction="blunttrauma" deep_correctionmultiplier="0.05" deep_protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" deep_targetidentifiers="damage" />
   </Item>
 
   <Item identifier="deep_alice_battlesuit_shorthair_EXO" InvulnerabletoDamage="true" subcategory="deep_exo" category="Diving" tags="diving,deepdiving,deepdivinglarge,divinggear_wearableindoors,human" fireproof="true" cargocontaineridentifier="metalcrate" description="" scale="0.5" impactsoundtag="impact_metal_heavy">
@@ -174,7 +174,7 @@
       </TickBox>
     </CustomInterface>
     <StatusHUD drawhudwhenequipped="true" overlaycolor="0,0,0,0" range="3000" showdeadcharacters="false" showtexts="true"/>
-    <DeepArmor type="metal" level="10" ricochetchance="0.5" aftereffectmultiplier="0.1" penresistance="0.8" ignoredamage="true" enablecorrection="true" correctionaffliction="blunttrauma" correctionmultiplier="0.05" protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" targetidentifiers="damage" />
+    <DeepArmor deep_type="metal" deep_level="10" deep_ricochetchance="0.5" deep_aftereffectmultiplier="0.1" deep_penresistance="0.8" deep_ignoredamage="true" deep_enablecorrection="true" deep_correctionaffliction="blunttrauma" deep_correctionmultiplier="0.05" deep_protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" deep_targetidentifiers="damage" />
   </Item>
 
 </Items>

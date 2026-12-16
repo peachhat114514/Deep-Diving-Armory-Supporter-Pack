@@ -20,7 +20,7 @@
     <Body width="40" height="50" density="10" />
     <VirtualizedMagazine MaxSize="100" AllowedAmmoTags="deep_762x39_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
+    <DeepManualMagazineLoading />
   </Item>
   <Item name="" identifier="deep_792x33_virtual_30_mkb42h" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="4" scale="0.2" health="30" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_mkb42h_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
@@ -42,7 +42,7 @@
     <Body width="40" height="50" density="10" />
     <VirtualizedMagazine MaxSize="30" AllowedAmmoTags="deep_792x33_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
+    <DeepManualMagazineLoading />
   </Item>
   <Item name="" identifier="deep_762x54r_virtual_100_6p41" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.22" health="100" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_6p41_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
@@ -64,7 +64,7 @@
     <Body width="40" height="50" density="10" />
     <VirtualizedMagazine MaxSize="100" AllowedAmmoTags="deep_762x54r_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
+    <DeepManualMagazineLoading />
   </Item>
   <Item name="" identifier="deep_338nm_virtual_100_rm338" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.25" health="100" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_338nm_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
@@ -86,7 +86,7 @@
     <Body width="40" height="50" density="10" />
     <VirtualizedMagazine MaxSize="100" AllowedAmmoTags="deep_338nm_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
+    <DeepManualMagazineLoading />
   </Item>
   <Item name="" identifier="deep_338lm_virtual_10_mk22" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="2" scale="0.2" health="10" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_338lm_mk22_mag,86_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
@@ -108,13 +108,13 @@
     <Body width="40" height="50" density="10" />
     <VirtualizedMagazine MaxSize="10" AllowedAmmoTags="deep_338lm_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
-    <EquipEffects>
-      <Effect source="weapon" statskey="expansion_mag" blockedbydeepenemy="true">
-        <Stat stattype="WeaponsSkillBonus" value="-15" />
-        <Stat stattype="MovementSpeed" value="-0.1" />
-      </Effect>
-    </EquipEffects>
+    <DeepManualMagazineLoading />
+    <DeepEquipEffects>
+      <DeepEffect deep_source="weapon" deep_statskey="expansion_mag" deep_blockedbydeepenemy="true">
+        <DeepStat deep_stattype="WeaponsSkillBonus" deep_value="-15" />
+        <DeepStat deep_stattype="MovementSpeed" deep_value="-0.1" />
+      </DeepEffect>
+    </DeepEquipEffects>
   </Item>
   <Item name="" identifier="deep_50beowulf_virtual_10_ar50" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="4" scale="0.28" health="10" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_50beowulf_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
@@ -136,7 +136,7 @@
     <Body width="40" height="50" density="10" />
     <VirtualizedMagazine MaxSize="10" AllowedAmmoTags="deep_50beowulf_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
+    <DeepManualMagazineLoading />
   </Item>
   <Item name="" identifier="deep_556x45_virtual_300_hs3000" subcategory="deep_virtual_mag" allowdroppingonswap="false" maxstacksize="32" maxstacksizecharacterinventory="1" scale="0.25" health="300" category="Weapon" cargocontaineridentifier="metalcrate" linkable="true" tags="smallitem,deep_hs3000_mag,deep_virtualmagazine" impactsoundtag="impact_metal_light">
     <!--
@@ -158,6 +158,6 @@
     <Body width="130" height="170" density="10" />
     <VirtualizedMagazine MaxSize="300" AllowedAmmoTags="deep_556x45_round" />
     <Holdable canBeCombined="true" slots="Any,RightHand,LeftHand" handle1="0,0" msg="ItemMsgPickUpSelect"></Holdable>
-    <ManualMagazineLoading />
+    <DeepManualMagazineLoading />
   </Item>
 </Items> 

@@ -164,6 +164,6 @@
       </SubContainer>
     </ItemContainer>
     <aitarget maxsightrange="1500" />
-    <DeepArmor type="metal" level="10" ricochetchance="0.5" aftereffectmultiplier="0.2" ignoredamage="true" protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" targetidentifiers="damage" />
+    <DeepArmor deep_type="metal" deep_level="10" deep_ricochetchance="0.5" deep_aftereffectmultiplier="0.2" deep_ignoredamage="true" deep_protectionarea="Torso,Waist,LeftArm,LeftForearm,LeftHand,RightArm,RightForearm,RightHand,LeftThigh,RightThigh,LeftLeg,RightLeg,LeftFoot,RightFoot,Head" deep_targetidentifiers="damage" />
   </Item>
 </Items>

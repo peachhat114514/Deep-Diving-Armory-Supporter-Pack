@@ -120,7 +120,7 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <SkillRequirementHint identifier="weapons" level="80" />
     <DeepEquipEffects>
-      <DeepEffect deep_source="held" deep_statskey="deep_fn57_mute" deep_blockedbydeepenemy="true">
+      <DeepEffect deep_source="held" deep_blockedbydeepenemy="true">
         <DeepStat deep_stattype="SoundRangeMultiplier" deep_value="-0.5" />
         <DeepStat deep_stattype="SightRangeMultiplier" deep_value="-0.5" />
       </DeepEffect>

@@ -73,11 +73,18 @@
     </Quality>
     <aitarget sightrange="200" soundrange="100" fadeouttime="1" />
     <DeepEquipEffects>
-      <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch" deep_condition="hastalent=deep_talent_all|deep_talent_elite_enemy, crouched">
+      <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch" deep_condition="team1, crouched">
         <DeepStat deep_stattype="MeleeAttackSpeed" deep_value="3" />
         <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
       </DeepEffect>
-      <DeepEffect deep_source="held" deep_condition="hastalent=deep_talent_all|deep_talent_elite_enemy, crouched, vitalityratio&lt;=0.5">
+      <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch" deep_condition="hastalent=deep_talent_elite_enemy, crouched">
+        <DeepStat deep_stattype="MeleeAttackSpeed" deep_value="3" />
+        <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
+      </DeepEffect>
+      <DeepEffect deep_source="held" deep_condition="team1, crouched, vitalityratio&lt;=0.5">
+        <DeepFlag deep_name="IgnoredByEnemyAI" />
+      </DeepEffect>
+      <DeepEffect deep_source="held" deep_condition="hastalent=deep_talent_elite_enemy, crouched, vitalityratio&lt;=0.5">
         <DeepFlag deep_name="IgnoredByEnemyAI" />
       </DeepEffect>
     </DeepEquipEffects>

@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" identifier="deep_rpd_thesun" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100,exotic_supply_create_4,deep_upgrade_tool_tun_phy" Scale="0.21" impactsoundtag="impact_metal_light" health="220">
+  <Item name="" identifier="deep_rpd_thesun" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100,exotic_supply_create_4,deep_upgrade_tool_tun_phy" Scale="0.21" impactsoundtag="impact_metal_light" health="220" deep_contracttags="machinegun">
     <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="10">
       <RequiredSkill identifier="weapons" level="80" />
       <RequiredItem identifier="tungsten_phy_barrel" amount="2" />
@@ -16,16 +16,6 @@
     <Sprite texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/RPD_TheSun.png" sourcerect="25,40,570,117" depth="0.55" origin="0.5,0.5" />
     <Body width="260" height="70" density="10" />
     <Holdable slots="Any,RightHand+LeftHand" controlpose="true" holdpos="40,-10" aimpos="63,5" handle1="-130,-25" handle2="80,20" holdangle="-35" msg="ItemMsgPickUpSelect">
-      <!-- 禁用机枪合约-->
-      <StatusEffect type="OnActive" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_no_machinegun_detect="gt 0.0" />
-        <dropitem />
-      </StatusEffect>
-      <!-- 二战老兵合约-->
-      <StatusEffect type="OnActive" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_wwt_detect="gt 0.0" />
-        <dropitem />
-      </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.7" setvalue="true" />
       <StatValue stattype="MovementSpeed" value="-0.2" />
 

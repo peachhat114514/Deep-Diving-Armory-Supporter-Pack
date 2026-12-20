@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" identifier="deep_meteorite" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="deep_meteorite" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100" Scale="0.5" impactsoundtag="impact_metal_light" deep_contracttags="gl">
     <!--消耗材料-->
     <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="10">
       <RequiredSkill identifier="weapons" level="80" />
@@ -18,16 +18,6 @@
     <Body width="260" height="80" density="10" />
     <!--双手拿-->
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="50,-10" aimpos="60,0" handle1="-55,-12" handle2="80,20" holdangle="-35" pickkey="Select" msg="ItemMsgEquipSelect">
-      <!-- 禁用榴弹合约-->
-      <StatusEffect type="OnActive" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_no_gl_detect="gt 0.0" />
-        <dropitem/>
-      </StatusEffect>
-      <!-- 二战老兵合约-->
-      <StatusEffect type="OnActive" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_wwt_detect="gt 0.0" />
-        <dropitem/>
-      </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.6" setvalue="true" />
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
 

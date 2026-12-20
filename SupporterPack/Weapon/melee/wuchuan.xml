@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
 
-  <Item name="" identifier="deep_wuchuan" subcategory="deep_special" health="1000" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Weapon" Tags="mediumitem,weapon,gunsmith,mountableweapon,sharptool,exotic_supply_create_4,deep_upgrade_tool_tun_phy" scale="0.5" allowasextracargo="true" requireaimtouse="true" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="deep_wuchuan" subcategory="deep_special" health="1000" damagedbyprojectiles="true" damagedbymeleeweapons="true" damagedbyrepairtools="true" category="Weapon" Tags="mediumitem,weapon,gunsmith,mountableweapon,sharptool,exotic_supply_create_4,deep_upgrade_tool_tun_phy" scale="0.5" allowasextracargo="true" requireaimtouse="true" impactsoundtag="impact_metal_light" deep_contracttags="wwt_ban">
     <Deconstruct time="20">
       <Item identifier="deep_tungsten" amount="2" />
     </Deconstruct>
@@ -18,11 +18,6 @@
       <sprite texture="%ModDir%/SupporterPack/weapon/melee/melee.png" canbehiddenbyotherwearables="false" sourcerect="20,5,477,109" rotation="270" inheritlimbdepth="false" depth="0.2" limb="Torso" scale="0.5" origin="0.5,0.3" />
     </Wearable>
     <MeleeWeapon slots="RightHand+LeftHand" blocksplayers="true" deep_nocollisionholdable="true" controlpose="true" holdpos="-20,-15" aimpos="40,-60" handle1="-70,-20" handle2="0,-20" holdangle="200" reload="1.2" range="75" combatPriority="200" msg="ItemMsgPickUpSelect">
-      <!-- 二战老兵合约-->
-      <StatusEffect type="OnActive" delay="1" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_wwt_detect="gt 0.0" />
-        <dropitem/>
-      </StatusEffect>
       <StatusEffect type="NotInWater" target="This" Condition="5" disabledeltatime="true" />
       <StatusEffect type="InWater" target="This" Condition="5" disabledeltatime="true" />
       <StatusEffect type="OnSecondaryUse" target="This" Condition="-6.5" disabledeltatime="true">

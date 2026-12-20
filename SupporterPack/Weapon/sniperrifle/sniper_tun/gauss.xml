@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Items>
-  <Item name="" identifier="deep_Gauss_Benzoyl_Peroxide" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100,exotic_supply_create_4,deep_upgrade_tool_tun_phy" deep_zoommultiplier="0.8" Scale="0.5" impactsoundtag="impact_metal_light">
+  <Item name="" identifier="deep_Gauss_Benzoyl_Peroxide" subcategory="deep_special" category="Weapon" cargocontaineridentifier="metalcrate" tags="mediumitem,weapon,gun,gunsmith,mountableweapon,deep_condition_100,exotic_supply_create_4,deep_upgrade_tool_tun_phy" deep_zoommultiplier="0.8" Scale="0.5" impactsoundtag="impact_metal_light" deep_contracttags="sniper">
     <Fabricate suitablefabricators="deep_general_fabricator" requiredtime="10">
       <RequiredSkill identifier="weapons" level="80" />
       <RequiredItem identifier="tungsten_phy_barrel" amount="4" />
@@ -15,16 +15,6 @@
     <Sprite texture="%ModDir%/SupporterPack/weapon/sniperrifle/sniper_tun/sniper_tun.png" sourcerect="1346,26,369,82" depth="0.55" origin="0.5,0.5" />
     <Body width="370" height="80" density="10" />
     <Holdable slots="RightHand+LeftHand" controlpose="true" holdpos="70,-10" aimpos="90,5" handle1="-85,-8" handle2="100,20" holdangle="-35" pickkey="Select" msg="ItemMsgEquipSelect">
-      <!-- 二战老兵合约-->
-      <StatusEffect type="OnActive" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_wwt_detect="gt 0.0" />
-        <dropitem />
-      </StatusEffect>
-      <!-- 禁用狙击合约-->
-      <StatusEffect type="OnActive" interval="0.9" targettype="This,Character" setvalue="true" comparison="and">
-        <Conditional deep_contract_no_sniper_detect="gt 0.0" />
-        <dropitem />
-      </StatusEffect>
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.5" setvalue="true" />
       <StatusEffect type="OnActive" target="Character" SpeedMultiplier="0.7" setvalue="true" />
       <StatusEffect type="OnActive" target="This" Interval="0.5">

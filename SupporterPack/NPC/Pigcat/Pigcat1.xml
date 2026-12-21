@@ -2,6 +2,7 @@
 <npcsets>
     <npcset identifier="deep_pigcat_team">
         <npc identifier="deep_pigcat_team_peachhat" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -72,7 +73,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_peach" />
                 <!--天赋-->
 
             </ItemSet>
@@ -80,6 +80,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_FL" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_blaster" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -139,7 +140,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_fl" />
                 <!--天赋-->
 
             </ItemSet>
@@ -147,6 +147,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_moonwolf" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -211,7 +212,6 @@
                 <!--爆破物-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_moonwolf" />
                 <!--天赋-->
 
             </ItemSet>
@@ -219,6 +219,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_renhan" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_renhan,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -266,7 +267,6 @@
                 <!--武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_renhan" />
                 <!--天赋-->
 
             </ItemSet>
@@ -274,6 +274,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_thesun" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_thesun,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -356,7 +357,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_thesun" />
                 <!--天赋-->
 
             </ItemSet>
@@ -364,6 +364,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_ben" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -424,7 +425,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_ben" />
                 <!--天赋-->
 
             </ItemSet>
@@ -432,6 +432,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_yangpai" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -501,7 +502,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_yangpai" />
                 <!--天赋-->
 
             </ItemSet>
@@ -509,6 +509,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baka" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -566,7 +567,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_baka" />
                 <!--天赋-->
 
             </ItemSet>
@@ -574,6 +574,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_pigbig" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_striker" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -631,7 +632,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_pigbig" />
                 <!--天赋-->
 
             </ItemSet>
@@ -639,6 +639,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_mark" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_blaster,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -700,7 +701,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_mark" />
                 <!--天赋-->
 
             </ItemSet>
@@ -708,6 +708,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xiaohua" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -786,7 +787,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_xiaohua" />
                 <!--天赋-->
 
             </ItemSet>
@@ -794,6 +794,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_rat_snake" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_machinegunner" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -846,7 +847,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_rat_snake" />
                 <!--天赋-->
 
             </ItemSet>
@@ -854,6 +854,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_kuai" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_machinegunner,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -932,7 +933,6 @@
                 <!--基因-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_kuai" />
                 <!--天赋-->
 
             </ItemSet>
@@ -940,6 +940,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_ruarua" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -991,7 +992,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_ruarua" />
                 <!--天赋-->
 
             </ItemSet>
@@ -999,6 +999,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_mile" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1055,7 +1056,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_mile" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1063,6 +1063,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xuefeng" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1124,7 +1125,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_xuefeng" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1132,6 +1132,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_cat_master" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1193,7 +1194,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_cat_master" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1201,6 +1201,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_koishi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_striker,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1260,7 +1261,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_koishi" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1268,6 +1268,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_binary" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1339,7 +1340,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_binary" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1347,6 +1347,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_taidian" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1403,7 +1404,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_taidian" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1411,6 +1411,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_heyuanmu" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1465,7 +1466,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_heyuanmu" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1473,6 +1473,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_douzi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_machinegunner,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1541,7 +1542,6 @@
                 <!--基因-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_douzi" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1549,6 +1549,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_man" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_machinegunner" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1631,7 +1632,6 @@
                 <!--基因-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_man" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1639,6 +1639,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_diluka" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_machinegunner" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1689,7 +1690,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_diluka" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1697,6 +1697,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_tuanzi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1765,7 +1766,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_tuanzi" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1773,6 +1773,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_roger" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1833,7 +1834,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_roger" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1841,6 +1841,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_yangtuo" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1905,7 +1906,6 @@
                 <!--基因-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_yangtuo" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1913,6 +1913,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xiaolongbao" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_blaster" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -1978,7 +1979,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_xiaolongbao" />
                 <!--天赋-->
 
             </ItemSet>
@@ -1986,6 +1986,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baixi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2057,7 +2058,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_baixi" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2065,6 +2065,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_top" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2121,7 +2122,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_top" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2129,6 +2129,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_luoweier" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2206,7 +2207,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_luoweier" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2214,6 +2214,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_baidi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2289,7 +2290,6 @@
                 <!--基因-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_baidi" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2297,6 +2297,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_2r4g" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_striker,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2375,7 +2376,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_2r4g" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2383,6 +2383,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_noob" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2448,7 +2449,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_noob" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2456,6 +2456,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_handong" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_striker" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2531,7 +2532,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_handong" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2539,6 +2539,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_cifang" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2614,7 +2615,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_cifang" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2622,6 +2622,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_39" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2678,7 +2679,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_39" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2686,6 +2686,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_huohuade" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2746,7 +2747,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_huohuade" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2754,6 +2754,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_paidaxing" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2811,7 +2812,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_paidaxing" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2819,6 +2819,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_50bro" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2889,7 +2890,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_50bro" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2897,6 +2897,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_ludao" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -2953,7 +2954,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_ludao" />
                 <!--天赋-->
 
             </ItemSet>
@@ -2961,6 +2961,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_godfatherkeha" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3029,7 +3030,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_godfatherkeha" />
                 <!--天赋-->
 
             </ItemSet>
@@ -3037,6 +3037,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xiaochun" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_sniper" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3097,7 +3098,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_xiaochun" />
                 <!--天赋-->
 
             </ItemSet>
@@ -3105,6 +3105,7 @@
         </npc>
 
         <npc identifier="deep_pigcat_team_xianbei" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        	<DeepNpcAbility preset="pigcat_machinegunner" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3159,14 +3160,14 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_xianbei" />
                 <!--天赋-->
 
             </ItemSet>
 
         </npc>
 
-        <npc identifier="deep_pigcat_team_douzi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team_douzi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000" deep_exclude_enemyRadar="true">
+        	<DeepNpcAbility preset="pigcat_machinegunner,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3225,14 +3226,14 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_douzi" />
                 <!--天赋-->
 
             </ItemSet>
 
         </npc>
 
-        <npc identifier="deep_pigcat_team_fl_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team_fl_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000" deep_exclude_enemyRadar="true">
+        	<DeepNpcAbility preset="pigcat_blaster" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3299,14 +3300,14 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_fl" />
                 <!--天赋-->
 
             </ItemSet>
 
         </npc>
 
-        <npc identifier="deep_pigcat_team_baidi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team_baidi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000" deep_exclude_enemyRadar="true">
+        	<DeepNpcAbility preset="pigcat_soldier" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3383,14 +3384,14 @@
                 <!--基因-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_baidi" />
                 <!--天赋-->
 
             </ItemSet>
 
         </npc>
 
-        <npc identifier="deep_pigcat_team_paidaxing_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team_paidaxing_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000" deep_exclude_enemyRadar="true">
+        	<DeepNpcAbility preset="pigcat_sniper" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3440,14 +3441,14 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_paidaxing" />
                 <!--天赋-->
 
             </ItemSet>
 
         </npc>
 
-        <npc identifier="deep_pigcat_team_renhan_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team_renhan_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000" deep_exclude_enemyRadar="true">
+        	<DeepNpcAbility preset="pigcat_renhan,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3514,14 +3515,14 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_renhan" />
                 <!--天赋-->
 
             </ItemSet>
 
         </npc>
 
-        <npc identifier="deep_pigcat_team_thesun_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
+        <npc identifier="deep_pigcat_team_thesun_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000" deep_exclude_enemyRadar="true">
+        	<DeepNpcAbility preset="pigcat_thesun,pigcat_invisible" />
             <DeepResistanceLimit>
                 <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
@@ -3591,7 +3592,6 @@
                 <!--近战武器-->
 
                 <!--天赋-->
-                <Item identifier="deep_talent_pigcat_thesun" />
                 <!--天赋-->
 
             </ItemSet>

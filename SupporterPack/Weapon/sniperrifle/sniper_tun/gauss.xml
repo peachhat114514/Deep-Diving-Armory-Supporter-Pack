@@ -89,8 +89,8 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <SkillRequirementHint identifier="weapons" level="100" />
     <DeepEquipEffects>
-      <DeepEffect deep_source="worn">
-        <DeepStat deep_stattype="MovementSpeed" deep_value="-0.2" />
+      <DeepEffect source="worn">
+        <DeepStat stattype="MovementSpeed" value="-0.2" />
       </DeepEffect>
     </DeepEquipEffects>
   </Item>

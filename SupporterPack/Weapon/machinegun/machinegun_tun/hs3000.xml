@@ -14,7 +14,7 @@
     </Deconstruct>
     <InventoryIcon texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun45.png" sourcerect="791,13,215,218" origin="0.5,0.5" />
     <Sprite texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" sourcerect="18,465,541,151" depth="0.55" origin="0.5,0.5" />
-    <DeepSpinningBarrels texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" sourcerect="986,807,24,288" origin="0.5,1.4" deep_barrelcount="6" deep_muzzleattop="false" deep_pivot="-140,15" deep_spindistance="45" deep_depthdelta="0" deep_maxspinspeed="1800" deep_spinupaccel="2700" deep_spindownaccel="900" deep_triggertimeout="0.1" />
+    <DeepSpinningBarrels texture="%ModDir%/SupporterPack/weapon/machinegun/machinegun_tun/Sprite/HS_3000.png" sourcerect="986,807,24,288" origin="0.5,1.4" barrelcount="6" muzzleattop="false" pivot="-140,15" spindistance="45" depthdelta="0" maxspinspeed="1800" spinupaccel="2700" spindownaccel="900" triggertimeout="0.1" />
     <Body width="540" height="150" density="10" />
     <Holdable slots="RightHand" controlpose="true" holdpos="80,-40" holdangle="30" aimpos="80,-50" handle1="-240,30" pickkey="Select" msg="ItemMsgEquipSelect">
       <StatusEffect type="OnSecondaryUse" target="Character" SpeedMultiplier="0.2" setvalue="true" />
@@ -115,13 +115,13 @@
     <Upgrade gameversion="0.10.0.0" scale="0.5" />
     <SkillRequirementHint identifier="weapons" level="100" />
     <DeepEquipEffects>
-      <DeepEffect deep_source="held" deep_blockedbydeepenemy="true">
+      <DeepEffect source="held" blockedbydeepenemy="true">
         <DeepConditional team1="true" />
         <DeepConditional crouched="true" />
-        <DeepStat deep_stattype="RangedSpreadReduction" deep_value="0.7" />
+        <DeepStat stattype="RangedSpreadReduction" value="0.7" />
       </DeepEffect>
-      <DeepEffect deep_source="held" deep_blockedbydeepenemy="true">
-        <DeepTalentMarker deep_name="deep_machinegunner_heavy_detect" />
+      <DeepEffect source="held" blockedbydeepenemy="true">
+        <DeepTalentMarker name="deep_machinegunner_heavy_detect" />
       </DeepEffect>
     </DeepEquipEffects>
   </Item>

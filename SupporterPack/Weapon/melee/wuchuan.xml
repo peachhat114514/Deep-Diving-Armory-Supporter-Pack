@@ -68,29 +68,29 @@
     </Quality>
     <aitarget sightrange="200" soundrange="100" fadeouttime="1" />
     <DeepEquipEffects>
-      <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch">
+      <DeepEffect source="held" statskey="deep_wuchuan_crouch">
         <DeepConditional team1="true" />
         <DeepConditional crouched="true" />
-        <DeepStat deep_stattype="MeleeAttackSpeed" deep_value="3" />
-        <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
+        <DeepStat stattype="MeleeAttackSpeed" value="3" />
+        <DeepResistance id="damage" multiplier="0.2" source="deep_wuchuan_crouch" />
       </DeepEffect>
-      <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch">
-        <DeepConditional deep_enemytier="elite" />
+      <DeepEffect source="held" statskey="deep_wuchuan_crouch">
+        <DeepConditional enemytier="elite" />
         <DeepConditional crouched="true" />
-        <DeepStat deep_stattype="MeleeAttackSpeed" deep_value="3" />
-        <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
+        <DeepStat stattype="MeleeAttackSpeed" value="3" />
+        <DeepResistance id="damage" multiplier="0.2" source="deep_wuchuan_crouch" />
       </DeepEffect>
-      <DeepEffect deep_source="held">
+      <DeepEffect source="held">
         <DeepConditional team1="true" />
         <DeepConditional crouched="true" />
         <DeepConditional vitalityratio="lte 0.5" />
-        <DeepFlag deep_name="IgnoredByEnemyAI" />
+        <DeepFlag name="IgnoredByEnemyAI" />
       </DeepEffect>
-      <DeepEffect deep_source="held">
-        <DeepConditional deep_enemytier="elite" />
+      <DeepEffect source="held">
+        <DeepConditional enemytier="elite" />
         <DeepConditional crouched="true" />
         <DeepConditional vitalityratio="lte 0.5" />
-        <DeepFlag deep_name="IgnoredByEnemyAI" />
+        <DeepFlag name="IgnoredByEnemyAI" />
       </DeepEffect>
     </DeepEquipEffects>
   </Item>

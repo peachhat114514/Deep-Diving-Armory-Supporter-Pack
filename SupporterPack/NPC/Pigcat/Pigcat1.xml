@@ -3,7 +3,7 @@
     <npcset identifier="deep_pigcat_team">
         <npc identifier="deep_pigcat_team_peachhat" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -81,7 +81,7 @@
 
         <npc identifier="deep_pigcat_team_FL" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -148,7 +148,7 @@
 
         <npc identifier="deep_pigcat_team_moonwolf" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -220,7 +220,7 @@
 
         <npc identifier="deep_pigcat_team_renhan" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -275,7 +275,7 @@
 
         <npc identifier="deep_pigcat_team_thesun" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -365,7 +365,7 @@
 
         <npc identifier="deep_pigcat_team_ben" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -433,7 +433,7 @@
 
         <npc identifier="deep_pigcat_team_yangpai" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -510,7 +510,7 @@
 
         <npc identifier="deep_pigcat_team_baka" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -575,7 +575,7 @@
 
         <npc identifier="deep_pigcat_team_pigbig" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -640,7 +640,7 @@
 
         <npc identifier="deep_pigcat_team_mark" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -709,7 +709,7 @@
 
         <npc identifier="deep_pigcat_team_xiaohua" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -795,7 +795,7 @@
 
         <npc identifier="deep_pigcat_team_rat_snake" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -855,7 +855,7 @@
 
         <npc identifier="deep_pigcat_team_kuai" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -941,7 +941,7 @@
 
         <npc identifier="deep_pigcat_team_ruarua" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1000,7 +1000,7 @@
 
         <npc identifier="deep_pigcat_team_mile" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1064,7 +1064,7 @@
 
         <npc identifier="deep_pigcat_team_xuefeng" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_medicaldoctor_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1133,7 +1133,7 @@
 
         <npc identifier="deep_pigcat_team_cat_master" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1202,7 +1202,7 @@
 
         <npc identifier="deep_pigcat_team_koishi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1269,7 +1269,7 @@
 
         <npc identifier="deep_pigcat_team_binary" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1348,7 +1348,7 @@
 
         <npc identifier="deep_pigcat_team_taidian" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1412,7 +1412,7 @@
 
         <npc identifier="deep_pigcat_team_heyuanmu" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1474,7 +1474,7 @@
 
         <npc identifier="deep_pigcat_team_douzi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1550,7 +1550,7 @@
 
         <npc identifier="deep_pigcat_team_man" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1640,7 +1640,7 @@
 
         <npc identifier="deep_pigcat_team_diluka" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1698,7 +1698,7 @@
 
         <npc identifier="deep_pigcat_team_tuanzi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1774,7 +1774,7 @@
 
         <npc identifier="deep_pigcat_team_roger" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1842,7 +1842,7 @@
 
         <npc identifier="deep_pigcat_team_yangtuo" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1914,7 +1914,7 @@
 
         <npc identifier="deep_pigcat_team_xiaolongbao" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -1987,7 +1987,7 @@
 
         <npc identifier="deep_pigcat_team_baixi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2066,7 +2066,7 @@
 
         <npc identifier="deep_pigcat_team_top" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2130,7 +2130,7 @@
 
         <npc identifier="deep_pigcat_team_luoweier" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2215,7 +2215,7 @@
 
         <npc identifier="deep_pigcat_team_baidi" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2298,7 +2298,7 @@
 
         <npc identifier="deep_pigcat_team_2r4g" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2384,7 +2384,7 @@
 
         <npc identifier="deep_pigcat_team_noob" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2457,7 +2457,7 @@
 
         <npc identifier="deep_pigcat_team_handong" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2540,7 +2540,7 @@
 
         <npc identifier="deep_pigcat_team_cifang" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2623,7 +2623,7 @@
 
         <npc identifier="deep_pigcat_team_39" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2687,7 +2687,7 @@
 
         <npc identifier="deep_pigcat_team_huohuade" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2755,7 +2755,7 @@
 
         <npc identifier="deep_pigcat_team_paidaxing" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2820,7 +2820,7 @@
 
         <npc identifier="deep_pigcat_team_50bro" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2898,7 +2898,7 @@
 
         <npc identifier="deep_pigcat_team_ludao" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -2962,7 +2962,7 @@
 
         <npc identifier="deep_pigcat_team_godfatherkeha" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3038,7 +3038,7 @@
 
         <npc identifier="deep_pigcat_team_xiaochun" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3106,7 +3106,7 @@
 
         <npc identifier="deep_pigcat_team_xianbei" commonness="0" tags="bandit" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3168,7 +3168,7 @@
 
         <npc identifier="deep_pigcat_team_douzi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3234,7 +3234,7 @@
 
         <npc identifier="deep_pigcat_team_fl_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3308,7 +3308,7 @@
 
         <npc identifier="deep_pigcat_team_baidi_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3392,7 +3392,7 @@
 
         <npc identifier="deep_pigcat_team_paidaxing_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3449,7 +3449,7 @@
 
         <npc identifier="deep_pigcat_team_renhan_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->
@@ -3523,7 +3523,7 @@
 
         <npc identifier="deep_pigcat_team_thesun_hunter" commonness="0" tags="bandit,HideInThermalGoggles" job="deep_securityofficer_enemy_elite" behavior="Patrol" healthmultiplier="1" healthmultiplierinmultiplayer="1" aimspeed="100" aimaccuracy="1" reportrange="500" hearing="0" pathfinderpriority="0.5" skillmultiplier="20" findweaponsrange="2000">
             <DeepResistanceLimit>
-                <DeepTargetAffliction deep_target="gunshotwound" deep_limitmax="0.8" />
+                <DeepTargetAffliction target="gunshotwound" limitmax="0.8" />
             </DeepResistanceLimit>
             <ItemSet commonness="100">
                 <!--装备-->

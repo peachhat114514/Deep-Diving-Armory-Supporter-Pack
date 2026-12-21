@@ -75,7 +75,7 @@
         <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
       </DeepEffect>
       <DeepEffect deep_source="held" deep_statskey="deep_wuchuan_crouch">
-        <DeepConditional hastalent="deep_talent_elite_enemy" />
+        <DeepConditional deep_enemytier="elite" />
         <DeepConditional crouched="true" />
         <DeepStat deep_stattype="MeleeAttackSpeed" deep_value="3" />
         <DeepResistance deep_id="damage" deep_multiplier="0.2" deep_source="deep_wuchuan_crouch" />
@@ -87,7 +87,7 @@
         <DeepFlag deep_name="IgnoredByEnemyAI" />
       </DeepEffect>
       <DeepEffect deep_source="held">
-        <DeepConditional hastalent="deep_talent_elite_enemy" />
+        <DeepConditional deep_enemytier="elite" />
         <DeepConditional crouched="true" />
         <DeepConditional vitalityratio="lte 0.5" />
         <DeepFlag deep_name="IgnoredByEnemyAI" />

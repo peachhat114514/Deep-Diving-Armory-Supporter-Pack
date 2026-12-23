@@ -54,12 +54,11 @@
       <WaitAction time="1" />
       <SpawnAction npcsetidentifier="deep_pigcat_team" npcidentifier="deep_pigcat_team_xiaohua" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
       <WaitAction time="1" />
-      <SpawnAction itemidentifier="deep_white_keycard" targetinventory="pigcatteam_2" targettag="deep_keycard"/>
-      <WaitAction time="1" />
-
       <Label name="deep_all_reinforce1_alive" />
       <CountTargetsAction targettag="pigcatteam_2" MaxAmount="0">
+        <Conditional IsDead="False" />
         <Success>
+          <SpawnAction itemidentifier="deep_white_keycard" targetinventory="player" targettag="deep_keycard"/>
           <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_end_3" />
           <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="2" />
         </Success>
@@ -92,12 +91,11 @@
       <WaitAction time="1" />
       <SpawnAction npcsetidentifier="deep_pigcat_team2" npcidentifier="deep_pigcat_team2_zhuxi" LootingIsStealing="false" TeamID="None" targettag="pigcatteam_2" spawnlocation="Outpost" spawnpointtag="deep_enemy_reinforce" spawnpointtype="human" RequireSpawnPointTag="true" AllowInPlayerView="false" />
       <WaitAction time="1" />
-      <SpawnAction itemidentifier="deep_white_keycard" targetinventory="pigcatteam_2" targettag="deep_keycard"/>
-      <WaitAction time="1" />
-
       <Label name="deep_all_reinforce1_alive" />
       <CountTargetsAction targettag="pigcatteam_2" MaxAmount="0">
+        <Conditional IsDead="False" />
         <Success>
+          <SpawnAction itemidentifier="deep_white_keycard" targetinventory="player" targettag="deep_keycard"/>
           <TriggerEventAction Identifier="deep_sp_pigcat_reinforce_end_3" />
           <MissionStateAction missionidentifier="deep_destory_pigcatteam_nightmare_first" operation="Set" value="2" />
         </Success>

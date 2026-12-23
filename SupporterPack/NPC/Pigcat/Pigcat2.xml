@@ -86,7 +86,8 @@
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
-                <Item identifier="deep_fast_helmet_ghost_origin_npc_thermalgoggles" equip="true">
+                <Item identifier="deep_fast_helmet_ghost_origin" equip="true">
+                    <Item identifier="thermalgoggles_t7" />
                     <Item identifier="chip_striker" />
                     <Item identifier="chip_security_2" />
                 </Item>
@@ -516,7 +517,7 @@
                 <Item identifier="idcard" equip="true" />
                 <Item identifier="gssh01_headset" equip="true">
                 </Item>
-                <Item identifier="6b47_npc" equip="true">
+                <Item identifier="6b47" equip="true">
                     <Item identifier="chip_machinegunner" />
                     <Item identifier="chip_security_2" />
                 </Item>
@@ -808,7 +809,8 @@
             <ItemSet commonness="100">
                 <!--装备-->
                 <Item identifier="idcard" equip="true" />
-                <Item identifier="deep_fast_helmet_ghost_origin_npc_thermalgoggles" equip="true">
+                <Item identifier="deep_fast_helmet_ghost_origin" equip="true">
+                    <Item identifier="thermalgoggles_t7" />
                     <Item identifier="chip_marksman" />
                     <Item identifier="chip_security_2" />
                 </Item>
